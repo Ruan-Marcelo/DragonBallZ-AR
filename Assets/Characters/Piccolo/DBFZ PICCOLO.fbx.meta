@@ -1,0 +1,3591 @@
+fileFormatVersion: 2
+guid: f30dc99c98f8d0340818981f6f5f00b2
+ModelImporter:
+  serializedVersion: 24300
+  internalIDToNameTable: []
+  externalObjects:
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 30_40-mesh11.008_0.1_16_16
+    second: {fileID: 2100000, guid: b51f358bc90f97e43aaf54a9379eeb0a, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 40_+40-mesh0.015.40-mesh0.015_0.1_16_16
+    second: {fileID: 2100000, guid: 44d14808d268880449eb428afba83ddb, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 40_+40-mesh2.015.40-mesh2.015_0.1_16_16
+    second: {fileID: 2100000, guid: 2b91d545606e2a446b5d5d54e03c1441, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 40_40-mesh0.016_0.1_16_16
+    second: {fileID: 2100000, guid: 265bc16714eb6a94498ae7bd1be31ffe, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 40_40-mesh1.016_0.1_16_16
+    second: {fileID: 2100000, guid: e1cfe1e93e795b7468508264da984627, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 40_40-mesh10.009_0.1_16_16
+    second: {fileID: 2100000, guid: 9b61b636507a7ee42bf332f5206999d0, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 40_40-mesh12.008_0.1_16_16
+    second: {fileID: 2100000, guid: 3d8960a6b5e5af14ca85c4163a3c61a6, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 40_40-mesh2.016_0.1_16_16
+    second: {fileID: 2100000, guid: c8d7596865b921a4b8c0a3f050aece8f, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 41_40-mesh13.008_0.1_16_16
+    second: {fileID: 2100000, guid: 72b37b69fef92a74cb56a9f0ebd954b9, type: 2}
+  - first:
+      type: UnityEngine:Material
+      assembly: UnityEngine.CoreModule
+      name: 41_40-mesh6.009_0.1_16_16
+    second: {fileID: 2100000, guid: a57e50cea0aa61a40bf959cb3e141459, type: 2}
+  materials:
+    materialImportMode: 2
+    materialName: 0
+    materialSearch: 1
+    materialLocation: 1
+    searchTexturesGlobally: 0
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    removeConstantScaleCurves: 0
+    motionNodeName: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    importAnimatedCustomProperties: 0
+    importConstraints: 0
+    animationCompression: 3
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    extraUserProperties: []
+    clipAnimations: []
+    isReadable: 0
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    useSRGBMaterialColor: 1
+    sortHierarchyByName: 1
+    importPhysicalCameras: 1
+    importVisibility: 1
+    importBlendShapes: 1
+    importCameras: 1
+    importLights: 1
+    nodeNameCollisionStrategy: 1
+    fileIdsGeneration: 2
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    keepQuads: 0
+    weldVertices: 1
+    bakeAxisConversion: 0
+    preserveHierarchy: 0
+    skinWeightsMode: 0
+    maxBonesPerVertex: 4
+    minBoneWeight: 0.001
+    optimizeBones: 1
+    generateMeshLods: 0
+    meshLodGenerationFlags: 0
+    maximumMeshLod: -1
+    meshOptimizationFlags: -1
+    indexFormat: 0
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVMarginMethod: 1
+    secondaryUVMinLightmapResolution: 40
+    secondaryUVMinObjectScale: 1
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+    strictVertexDataChecks: 0
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+    normalCalculationMode: 4
+    legacyComputeAllNormalsFromSmoothingGroupsWhenMeshHasBlendShapes: 0
+    blendShapeNormalImportMode: 1
+    normalSmoothingSource: 0
+  referencedClips: []
+  importAnimation: 1
+  humanDescription:
+    serializedVersion: 3
+    human:
+    - boneName: root hips
+      humanName: Hips
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: leg left thigh
+      humanName: LeftUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: leg right thigh
+      humanName: RightUpperLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: leg left knee
+      humanName: LeftLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: leg right knee
+      humanName: RightLowerLeg
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: leg left ankle
+      humanName: LeftFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: leg right ankle
+      humanName: RightFoot
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: spine lower
+      humanName: Spine
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: spine middle
+      humanName: Chest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: head neck lower
+      humanName: Neck
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: unused bone
+      humanName: Head
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm left shoulder 1
+      humanName: LeftShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm right shoulder 1
+      humanName: RightShoulder
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm left shoulder 2
+      humanName: LeftUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm right shoulder 2
+      humanName: RightUpperArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm left elbow
+      humanName: LeftLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm right elbow
+      humanName: RightLowerArm
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm left wrist
+      humanName: LeftHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm right wrist
+      humanName: RightHand
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: leg left toe
+      humanName: LeftToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: leg right toe
+      humanName: RightToes
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: unused g eye base l
+      humanName: LeftEye
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: head cheek right 1
+      humanName: RightEye
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: head jaw
+      humanName: Jaw
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm left finger 1a
+      humanName: Left Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm left finger 1b
+      humanName: Left Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm left finger 1c
+      humanName: Left Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm left finger 2a
+      humanName: Left Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm left finger 2b
+      humanName: Left Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm left finger 2c
+      humanName: Left Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm left finger 3a
+      humanName: Left Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm left finger 3b
+      humanName: Left Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm left finger 3c
+      humanName: Left Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm left finger 4a
+      humanName: Left Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm left finger 4b
+      humanName: Left Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm left finger 4c
+      humanName: Left Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm left finger 5a
+      humanName: Left Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm left finger 5b
+      humanName: Left Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm left finger 5c
+      humanName: Left Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm right finger 1a
+      humanName: Right Thumb Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm right finger 1b
+      humanName: Right Thumb Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm right finger 1c
+      humanName: Right Thumb Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm right finger 2a
+      humanName: Right Index Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm right finger 2b
+      humanName: Right Index Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm right finger 2c
+      humanName: Right Index Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm right finger 3a
+      humanName: Right Middle Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm right finger 3b
+      humanName: Right Middle Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm right finger 3c
+      humanName: Right Middle Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm right finger 4a
+      humanName: Right Ring Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm right finger 4b
+      humanName: Right Ring Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm right finger 4c
+      humanName: Right Ring Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm right finger 5a
+      humanName: Right Little Proximal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm right finger 5b
+      humanName: Right Little Intermediate
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: arm right finger 5c
+      humanName: Right Little Distal
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    - boneName: spine upper
+      humanName: UpperChest
+      limit:
+        min: {x: 0, y: 0, z: 0}
+        max: {x: 0, y: 0, z: 0}
+        value: {x: 0, y: 0, z: 0}
+        length: 0
+        modified: 0
+    skeleton:
+    - name: DBFZ PICCOLO(Clone)
+      parentName: 
+      position: {x: 0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: Armature
+      parentName: DBFZ PICCOLO(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: root ground
+      parentName: Armature
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 1, w: 0.00000004371139}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused armature.001
+      parentName: root ground
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 1, w: 0.00000004371139}
+      scale: {x: 1, y: 1, z: 1}
+    - name: root hips
+      parentName: unused armature.001
+      position: {x: 0.00000381471, y: -0.00024147867, z: 0.01528665}
+      rotation: {x: 0.71266896, y: -3.0611733e-13, z: -0.00017756001, w: 0.7015005}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg left thigh
+      parentName: root hips
+      position: {x: -0.0015953316, y: 8.8111844e-11, z: 0.00000019340746}
+      rotation: {x: 1, y: -0.00000018680925, z: -0.00024922294, w: -0.0000006715909}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg left knee
+      parentName: leg left thigh
+      position: {x: 4.880053e-10, y: 0.0063813115, z: -0.0000000034510959}
+      rotation: {x: -0.00000055089095, y: -0.0000000416801, z: -0.00000006820813, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: leg left ankle
+      parentName: leg left knee
+      position: {x: -8.504628e-11, y: 0.007976647, z: 1.0913936e-13}
+      rotation: {x: -0.6831829, y: -0.0010867245, z: 0.0012744014, w: 0.7302454}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: leg left toe
+      parentName: leg left ankle
+      position: {x: 5.0367814e-11, y: 0.0019985917, z: 4.0163286e-11}
+      rotation: {x: 0.0000000055889013, y: 0.000000017059392, z: 2.9103829e-11, w: 1}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: unused bip toe l end
+      parentName: leg left toe
+      position: {x: -6.872142e-11, y: 0.0019985915, z: 6.286427e-11}
+      rotation: {x: 0.9924727, y: -0.12196483, z: 0.003239319, w: 0.010585068}
+      scale: {x: 0.99999964, y: 1, z: 0.99999994}
+    - name: unused bip toe l end_end
+      parentName: unused bip toe l end
+      position: {x: -0, y: 0.000050000122, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg left knee adj 2
+      parentName: leg left knee
+      position: {x: -1.1430984e-10, y: 0.0007976662, z: -1.200533e-11}
+      rotation: {x: 1, y: -0.0000000041177786, z: -0.00024934215, w: 0.00000004371036}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp calf up l
+      parentName: leg left knee adj 2
+      position: {x: 2.1514779e-10, y: -0.00013294426, z: -1.9408617e-11}
+      rotation: {x: 1, y: 0.0000016353127, z: -0.00024850768, w: -0.0000001943008}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp calf up l end
+      parentName: unused gp calf up l
+      position: {x: -3.3894592e-11, y: 0.00013294476, z: 4.5110938e-12}
+      rotation: {x: -0.00000012330372, y: -0.000000025007692, z: 0.000000817154, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: unused gp calf up l end_end
+      parentName: unused gp calf up l end
+      position: {x: -0, y: 0.00013294448, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg left knee adj 4
+      parentName: leg left knee
+      position: {x: 2.5769792e-10, y: 0.00777723, z: 1.2259988e-11}
+      rotation: {x: 1, y: 0.0000017184083, z: -0.00025029582, w: 0.00000007592801}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp calf low l
+      parentName: leg left knee adj 4
+      position: {x: -8.582788e-11, y: 0.0001329446, z: -4.5474735e-12}
+      rotation: {x: 0.0000000732127, y: 0.0000011760682, z: 0.0000019794197, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: unused gp calf low l end
+      parentName: unused gp calf low l
+      position: {x: 2.9672548e-10, y: 0.0001329437, z: 6.9121596e-13}
+      rotation: {x: 9.313297e-10, y: 7.3896445e-12, z: 1.43245416e-11, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp calf low l end_end
+      parentName: unused gp calf low l end
+      position: {x: -0, y: 0.00013294359, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg left knee adj 3
+      parentName: leg left knee
+      position: {x: 5.095353e-10, y: 0.003988317, z: -7.821654e-12}
+      rotation: {x: 1, y: 0.00000014909381, z: -0.00024946136, w: 0.00000004374858}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp calf mid l
+      parentName: leg left knee adj 3
+      position: {x: 8.36095e-10, y: -0.00013294397, z: -1.9008439e-11}
+      rotation: {x: 1, y: -0.000005900856, z: -0.00025256074, w: 0.00000019321686}
+      scale: {x: 1, y: 0.99999976, z: 1}
+    - name: unused gp calf mid l end
+      parentName: unused gp calf mid l
+      position: {x: 7.4030594e-11, y: 0.00013294502, z: -8.185452e-12}
+      rotation: {x: 0.000000067621656, y: 0.000000048167294, z: -0.000002950146, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp calf mid l end_end
+      parentName: unused gp calf mid l end
+      position: {x: -0, y: 0.00013294537, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg left thigh adj 2
+      parentName: leg left thigh
+      position: {x: -3.783043e-10, y: 0.0006381282, z: 0.0000000027913118}
+      rotation: {x: 1, y: -0.00000015751348, z: -0.00024934215, w: 0.0000011483422}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: unused gp thigh up l
+      parentName: leg left thigh adj 2
+      position: {x: -1.4135366e-10, y: -0.00013294772, z: -0.000000002946599}
+      rotation: {x: 1, y: 0.00000034969926, z: -0.00024910373, w: -0.0000010290851}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: unused gp thigh up l end
+      parentName: unused gp thigh up l
+      position: {x: 8.7025e-11, y: 0.00013294595, z: 1.888111e-11}
+      rotation: {x: -0.00000052059045, y: -0.000000020152356, z: 0.00000017492029, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: unused gp thigh up l end_end
+      parentName: unused gp thigh up l end
+      position: {x: -0, y: 0.00013294687, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg left thigh adj 4
+      parentName: leg left thigh
+      position: {x: 2.753927e-10, y: 0.0057431785, z: -0.0000000027543865}
+      rotation: {x: -0.00000053785243, y: -0.00000006024869, z: -0.00000004931804, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: unused gp thigh low l
+      parentName: leg left thigh adj 4
+      position: {x: 9.978976e-11, y: -0.00013294327, z: -6.166374e-11}
+      rotation: {x: 1, y: 0.0000061630462, z: -0.0002525608, w: -0.00000019315064}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp thigh low l end
+      parentName: unused gp thigh low l
+      position: {x: -2.3173925e-11, y: 0.00013294493, z: 1.3169483e-11}
+      rotation: {x: -0.000000100183776, y: 0.000000007190806, z: 0.000003081294, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp thigh low l end_end
+      parentName: unused gp thigh low l end
+      position: {x: -0, y: 0.00013294448, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg left knee adj 1
+      parentName: leg left thigh
+      position: {x: 4.880053e-10, y: 0.0063813115, z: -0.0000000034510959}
+      rotation: {x: -0.0000005406464, y: -0.000000037176736, z: -0.00000007277118, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: unused gp knee l
+      parentName: leg left knee adj 1
+      position: {x: 2.1405185e-10, y: 0.00013294489, z: 1.2441887e-11}
+      rotation: {x: -0.00000019231808, y: 0.00000025222744, z: -0.00000025586462, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp knee l end
+      parentName: unused gp knee l
+      position: {x: -6.40739e-11, y: 0.00013294273, z: -1.45155355e-11}
+      rotation: {x: -0.000000009778919, y: -1.364242e-12, z: -2.9672265e-10, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp knee l end_end
+      parentName: unused gp knee l end
+      position: {x: -0, y: 0.00013294329, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg left thigh adj 3
+      parentName: leg left thigh
+      position: {x: 4.7099546e-10, y: 0.003190657, z: 1.16124284e-10}
+      rotation: {x: 0.08050027, y: 0.16384359, z: -0.16647258, w: 0.96900046}
+      scale: {x: 0.9999999, y: 0.99999994, z: 1}
+    - name: unused gp thigh mid l
+      parentName: leg left thigh adj 3
+      position: {x: 0.000039381295, y: -0.0001238441, z: 0.000027990862}
+      rotation: {x: 0.96904117, y: 0.16645162, z: 0.1636031, w: 0.080542386}
+      scale: {x: 1, y: 0.99999994, z: 0.9999999}
+    - name: unused gp thigh mid l end
+      parentName: unused gp thigh mid l
+      position: {x: -1.2764758e-11, y: 0.00013294652, z: -7.021299e-12}
+      rotation: {x: -0.000000031195242, y: -0.00000007328311, z: 0.000000015399225, w: 1}
+      scale: {x: 0.9999999, y: 0.9999999, z: 0.9999999}
+    - name: unused gp thigh mid l end_end
+      parentName: unused gp thigh mid l end
+      position: {x: -0, y: 0.00013294687, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: left left groin
+      parentName: leg left thigh
+      position: {x: -5.903348e-10, y: -0.000000002153756, z: 0.0000000034600816}
+      rotation: {x: 1, y: -0.00000019233939, z: -0.00024934215, w: 0.0000011483336}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: unused gdu groin sb l
+      parentName: left left groin
+      position: {x: 0.00000003066622, y: 0.0000000021086817, z: -0.00013294785}
+      rotation: {x: -0.7071084, y: -0.00017025699, z: 0.000008578845, w: 0.70710516}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.9999999}
+    - name: unused gdu groin sb l end
+      parentName: unused gdu groin sb l
+      position: {x: -1.5678893e-10, y: 0.00013294422, z: 5.085934e-10}
+      rotation: {x: 0.0000009806828, y: -4.973799e-11, z: -4.0517456e-10, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gdu groin sb l end_end
+      parentName: unused gdu groin sb l end
+      position: {x: -0, y: 0.00013294426, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg right thigh
+      parentName: root hips
+      position: {x: 0.0015953311, y: 0.0000000014826218, z: -0.00000019371465}
+      rotation: {x: 1, y: -0.00000023351899, z: -0.00024922288, w: -0.00000067160255}
+      scale: {x: 1, y: 0.9999998, z: 1}
+    - name: leg right thigh adj 2
+      parentName: leg right thigh
+      position: {x: -6.095206e-10, y: 0.0006381279, z: 0.00000000280972}
+      rotation: {x: 1, y: -0.00000019266925, z: -0.00024934215, w: 0.0000011483335}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp thigh up r
+      parentName: leg right thigh adj 2
+      position: {x: -3.223522e-10, y: -0.00013294612, z: -0.0000000029653164}
+      rotation: {x: 1, y: 0.00000037214346, z: -0.00024910373, w: -0.0000010290795}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: unused gp thigh up r end
+      parentName: unused gp thigh up r
+      position: {x: -1.0282747e-10, y: 0.00013294663, z: -3.6961864e-11}
+      rotation: {x: -0.00000051267284, y: -0.000000020155085, z: 0.00000018576918, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp thigh up r end_end
+      parentName: unused gp thigh up r end
+      position: {x: -0, y: 0.00013294687, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg right thigh adj 4
+      parentName: leg right thigh
+      position: {x: 5.220363e-10, y: 0.0057431823, z: -0.0000000028011709}
+      rotation: {x: -0.00000054344605, y: -0.000000031514787, z: -0.0000001252887, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp thigh low r
+      parentName: leg right thigh adj 4
+      position: {x: -1.3355929e-10, y: -0.00013294486, z: -1.3584213e-10}
+      rotation: {x: 1, y: -0.0000016200144, z: -0.00024850768, w: 0.00000031351388}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp thigh low r end
+      parentName: unused gp thigh low r
+      position: {x: 1.0395979e-10, y: 0.00013294294, z: 7.2031977e-12}
+      rotation: {x: 0.00000022016005, y: -0.00000003337857, z: -0.0000008097584, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp thigh low r end_end
+      parentName: unused gp thigh low r end
+      position: {x: -0, y: 0.00013294269, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg right knee adj 1
+      parentName: leg right thigh
+      position: {x: 7.9417983e-10, y: 0.0063813147, z: -0.0000000034978802}
+      rotation: {x: -0.00000054717134, y: -0.000000014159923, z: -0.00000014290436, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp knee r
+      parentName: leg right knee adj 1
+      position: {x: -2.5656845e-11, y: 0.00013294345, z: -7.10861e-11}
+      rotation: {x: 0.00000014016408, y: 0.00000023027633, z: -0.00000023369068, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp knee r end
+      parentName: unused gp knee r
+      position: {x: -2.4585686e-10, y: 0.00013294454, z: -1.4333636e-11}
+      rotation: {x: -0.00000002235178, y: -1.3869794e-11, z: -2.5090685e-10, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: unused gp knee r end_end
+      parentName: unused gp knee r end
+      position: {x: -0, y: 0.00013294448, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg right knee
+      parentName: leg right thigh
+      position: {x: 7.9417983e-10, y: 0.0063813147, z: -0.0000000034978802}
+      rotation: {x: -0.000000553225, y: -0.0000000417283, z: -0.000000114910115, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: leg right ankle
+      parentName: leg right knee
+      position: {x: -2.8789826e-10, y: 0.007976648, z: -4.5838533e-12}
+      rotation: {x: -0.6831829, y: -0.0010867233, z: 0.0012744003, w: 0.7302454}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: leg right toe
+      parentName: leg right ankle
+      position: {x: -2.5385816e-10, y: 0.001998592, z: 1.1408701e-10}
+      rotation: {x: -0.000000003724054, y: 0.000000017582352, z: 3.6379788e-11, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused bip toe r end
+      parentName: leg right toe
+      position: {x: -5.2161336e-10, y: 0.001998591, z: -1.4551915e-11}
+      rotation: {x: 0.9914413, y: -0.12075238, z: 0.0031907873, w: -0.049525965}
+      scale: {x: 1.0000013, y: 1.0000001, z: 1.0000002}
+    - name: unused bip toe r end_end
+      parentName: unused bip toe r end
+      position: {x: -0, y: 0.00004999997, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg right knee adj 2
+      parentName: leg right knee
+      position: {x: -3.1772743e-10, y: 0.00079766527, z: -3.9981386e-11}
+      rotation: {x: 1, y: -0.0000000041682435, z: -0.00024934215, w: 0.00000004371035}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp calf up r
+      parentName: leg right knee adj 2
+      position: {x: -7.550852e-11, y: -0.00013294512, z: 8.458301e-12}
+      rotation: {x: 1, y: 0.0000016364203, z: -0.00024850768, w: 0.00000043353242}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp calf up r end
+      parentName: unused gp calf up r
+      position: {x: -2.2326957e-10, y: 0.00013294427, z: 1.3860699e-11}
+      rotation: {x: 0.00000015562753, y: -0.000000024982796, z: 0.0000008182111, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp calf up r end_end
+      parentName: unused gp calf up r end
+      position: {x: -0, y: 0.00013294448, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg right knee adj 4
+      parentName: leg right knee
+      position: {x: 5.4679674e-11, y: 0.0077772313, z: 7.566996e-12}
+      rotation: {x: 1, y: 0.000001718008, z: -0.00025029576, w: 0.00000007592791}
+      scale: {x: 1, y: 0.99999976, z: 1}
+    - name: unused gp calf low r
+      parentName: leg right knee adj 4
+      position: {x: -5.2135646e-10, y: 0.00013294355, z: 1.5115801e-11}
+      rotation: {x: 0.0000000559832, y: 0.0000011770387, z: 0.000001980019, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp calf low r end
+      parentName: unused gp calf low r
+      position: {x: -1.414503e-10, y: 0.00013294477, z: -1.8007994e-12}
+      rotation: {x: 9.313421e-10, y: 1.4892976e-11, z: 2.262368e-11, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp calf low r end_end
+      parentName: unused gp calf low r end
+      position: {x: -0, y: 0.00013294462, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg right knee adj 3
+      parentName: leg right knee
+      position: {x: 3.064815e-10, y: 0.0039883177, z: -2.1827873e-11}
+      rotation: {x: 1, y: 0.00000014905109, z: -0.00024946136, w: 0.00000004374857}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp calf mid r
+      parentName: leg right knee adj 3
+      position: {x: -3.483126e-10, y: -0.00013294505, z: 2.7830536e-11}
+      rotation: {x: 1, y: 0.0000019428885, z: -0.0002486269, w: -0.000000075014846}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp calf mid r end
+      parentName: unused gp calf mid r
+      position: {x: 2.3305802e-12, y: 0.00013294477, z: 7.275957e-13}
+      rotation: {x: -0.000000021770749, y: -0.000000024961878, z: 0.0000009715092, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp calf mid r end_end
+      parentName: unused gp calf mid r end
+      position: {x: -0, y: 0.00013294448, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg right thigh adj 3
+      parentName: leg right thigh
+      position: {x: 4.80818e-10, y: 0.0031906674, z: -3.3105605e-11}
+      rotation: {x: -0.0010600851, y: 0.027470214, z: -0.027907493, w: 0.9992324}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: unused gp thigh mid r
+      parentName: leg right thigh adj 3
+      position: {x: 0.000007422141, y: -0.0001327394, z: -0.000000077765435}
+      rotation: {x: 0.99923927, y: 0.027907388, z: 0.027221413, w: -0.0010521837}
+      scale: {x: 1.0000025, y: 0.99999994, z: 0.99999994}
+    - name: unused gp thigh mid r end
+      parentName: unused gp thigh mid r
+      position: {x: -2.2919266e-12, y: 0.00013294783, z: -1.3533281e-11}
+      rotation: {x: -0.0000000013791477, y: -0.000000044701444, z: 0.000000003430387, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: unused gp thigh mid r end_end
+      parentName: unused gp thigh mid r end
+      position: {x: -0, y: 0.00013294687, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg right groin
+      parentName: leg right thigh
+      position: {x: -8.80932e-10, y: -0.0000000025073676, z: 0.0000000034598633}
+      rotation: {x: 1, y: -0.0000002391373, z: -0.00024934215, w: 0.0000011483219}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gdu groin sb r
+      parentName: leg right groin
+      position: {x: 0.00000003052551, y: -1.0710209e-10, z: -0.00013294778}
+      rotation: {x: -0.7071084, y: -0.00017025686, z: 0.000008578866, w: 0.70710516}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: unused gdu groin sb r end
+      parentName: unused gdu groin sb r
+      position: {x: 4.5447448e-11, y: 0.0001329443, z: 7.688038e-10}
+      rotation: {x: 0.0000009760262, y: 3.6038728e-11, z: -2.969216e-10, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gdu groin sb r end_end
+      parentName: unused gdu groin sb r end
+      position: {x: -0, y: 0.00013294433, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: pelvis adj
+      parentName: root hips
+      position: {x: -1.8235368e-12, y: 1.8953414e-10, z: -1.2571064e-10}
+      rotation: {x: 1, y: -0.0000000024041606, z: -0.00024910373, w: -0.00000031391707}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd pelvis scl end
+      parentName: pelvis adj
+      position: {x: -6.5383574e-11, y: 0.00029912515, z: 1.463826e-10}
+      rotation: {x: 1, y: -0.00000031033923, z: -0.00024898452, w: 0.0000006714671}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd pelvis scl end_end
+      parentName: unused gd pelvis scl end
+      position: {x: -0, y: 0.00021049503, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: spine lower
+      parentName: root hips
+      position: {x: 4.723324e-10, y: 0.0015288616, z: 2.8069308e-10}
+      rotation: {x: 0.00000010291115, y: -0.00000015726175, z: -0.00000015479418, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: spine middle
+      parentName: spine lower
+      position: {x: -2.1373125e-13, y: 0.0015288607, z: -4.718714e-12}
+      rotation: {x: 0.00000003166497, y: -2.746674e-10, z: -2.7830538e-10, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: spine upper
+      parentName: spine middle
+      position: {x: -1.2461498e-12, y: 0.0015288607, z: -2.6849563e-11}
+      rotation: {x: -0.36874256, y: -0.000034004202, z: 0.000058514503, w: 0.9295316}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: head neck lower
+      parentName: spine upper
+      position: {x: 0.00000032922358, y: 0.001790636, z: 0.0016860031}
+      rotation: {x: 0.36874253, y: 0.000034004606, z: -0.00005851365, w: 0.92953163}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head neck upper
+      parentName: head neck lower
+      position: {x: 3.623768e-14, y: 0.0022600605, z: -2.7105216e-11}
+      rotation: {x: 0.00000001676381, y: -9.094947e-12, z: -5.3432814e-12, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd head def
+      parentName: head neck upper
+      position: {x: 3.623768e-14, y: -0.0000000022611952, z: -2.7105642e-11}
+      rotation: {x: 0.08242575, y: 0.019096918, z: 0.018777074, w: 0.9962373}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head feeler right root
+      parentName: unused gd head def
+      position: {x: 0.00061421026, y: 0.0017942368, z: 0.0014558802}
+      rotation: {x: 0.2565248, y: 0.7274307, z: 0.6153441, w: -0.16245416}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+    - name: head feeler right 1
+      parentName: head feeler right root
+      position: {x: -7.4505804e-11, y: 0.00006647147, z: -0.0000000011106022}
+      rotation: {x: -0.0000019995498, y: -0.0000052156392, z: -0.0000025759728, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: head feeler right 2
+      parentName: head feeler right 1
+      position: {x: 7.4505804e-11, y: 0.0006647223, z: 0.0000000019045545}
+      rotation: {x: -0.00000019487925, y: -0.00000061269384, z: 0.0000004538233, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head feeler right 3
+      parentName: head feeler right 2
+      position: {x: 7.4505804e-11, y: 0.0005982487, z: 0.0000000029988587}
+      rotation: {x: 0.0000131931165, y: 0.000039440813, z: -0.00000031384843, w: 1}
+      scale: {x: 1, y: 0.9999999, z: 1}
+    - name: head feeler right 4
+      parentName: head feeler right 3
+      position: {x: -0, y: 0.00053177646, z: 8.2422047e-10}
+      rotation: {x: -0.0000000011641532, y: -4.656613e-10, z: 0.000000014100806, w: 1}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: unused gdu feeler r4 end
+      parentName: head feeler right 4
+      position: {x: -3.72529e-10, y: 0.000531778, z: -0.000000009397045}
+      rotation: {x: 0.21828453, y: 0.6919149, z: -0.6275316, w: -0.28250614}
+      scale: {x: 0.9999998, y: 0.9999998, z: 0.99999994}
+    - name: unused gdu feeler r4 end_end
+      parentName: unused gdu feeler r4 end
+      position: {x: -0, y: 0.000050001086, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head feeler left root
+      parentName: unused gd head def
+      position: {x: -0.00060712814, y: 0.0018361637, z: 0.0014057052}
+      rotation: {x: -0.25631455, y: 0.7284684, z: 0.59843916, w: 0.2133241}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000001}
+    - name: head feeler left 1
+      parentName: head feeler left root
+      position: {x: 3.7252902e-11, y: 0.00006647188, z: 0.0000000019394792}
+      rotation: {x: 0.000012532808, y: -0.000037896796, z: -0.000008921779, w: 1}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: head feeler left 2
+      parentName: head feeler left 1
+      position: {x: -7.4505804e-11, y: 0.0006647214, z: 1.3737007e-10}
+      rotation: {x: -0.000006541144, y: 0.000019586063, z: -0.0000008657298, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head feeler left 3
+      parentName: head feeler left 2
+      position: {x: -7.4505804e-11, y: 0.00059824996, z: 0.0000000021234154}
+      rotation: {x: 0.00000077439483, y: -0.0000022200404, z: -0.0000015589105, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: head feeler left 4
+      parentName: head feeler left 3
+      position: {x: 7.4505804e-11, y: 0.00053177483, z: 0.000000002440065}
+      rotation: {x: 2.3283064e-10, y: 5.820766e-10, z: -0.000000001069566, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: unused gdu feeler l4 end
+      parentName: head feeler left 4
+      position: {x: -0.0000000020116566, y: 0.00053177745, z: 0.000000013979151}
+      rotation: {x: -0.26013026, y: 0.740451, z: 0.589163, w: -0.19222784}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gdu feeler l4 end_end
+      parentName: unused gdu feeler l4 end
+      position: {x: -0, y: 0.00004999882, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: capillary 7
+      parentName: unused gd head def
+      position: {x: 0.000019782045, y: 0.002698242, z: 0.0009966796}
+      rotation: {x: 0.44418508, y: -0.07233304, z: -0.04491265, w: 0.8918803}
+      scale: {x: 0.9999999, y: 0.99999994, z: 1}
+    - name: unused gdu capillary mm2 end
+      parentName: capillary 7
+      position: {x: -0.000025028221, y: 0.0010704949, z: -0.00015915155}
+      rotation: {x: 0.93041974, y: -0.03091309, z: -0.06538091, w: -0.35928938}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: unused gdu capillary mm2 end_end
+      parentName: unused gdu capillary mm2 end
+      position: {x: -0, y: 0.00023948716, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: capillary 6
+      parentName: unused gd head def
+      position: {x: -0.001023231, y: 0.0022427125, z: 0.0006476505}
+      rotation: {x: -0.27714822, y: 0.673872, z: 0.5522009, w: 0.40516627}
+      scale: {x: 0.9999999, y: 0.99999976, z: 0.9999999}
+    - name: unused gdu capillary lf4 end
+      parentName: capillary 6
+      position: {x: 0.0002051483, y: 0.0011281379, z: 0.000036034788}
+      rotation: {x: 0.05252672, y: 0.117025755, z: 0.8625616, w: -0.4894216}
+      scale: {x: 0.9999999, y: 0.9999999, z: 1}
+    - name: unused gdu capillary lf4 end_end
+      parentName: unused gdu capillary lf4 end
+      position: {x: -0, y: 0.00023948977, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: capillary 4
+      parentName: unused gd head def
+      position: {x: -0.00018918105, y: 0.0016178932, z: 0.001501076}
+      rotation: {x: 0.770462, y: -0.16852263, z: -0.11379995, w: 0.6041838}
+      scale: {x: 0.9999999, y: 0.99999994, z: 1}
+    - name: unused gdu capillary fm1 end
+      parentName: capillary 4
+      position: {x: -0.000016068052, y: 0.0013127297, z: 0.000038677135}
+      rotation: {x: 0.97980213, y: -0.047745533, z: -0.1796739, w: 0.07365759}
+      scale: {x: 1.0000008, y: 1, z: 1.0000051}
+    - name: unused gdu capillary fm1 end_end
+      parentName: unused gdu capillary fm1 end
+      position: {x: -0, y: 0.00023948768, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: capillary 8
+      parentName: unused gd head def
+      position: {x: 0.00094782916, y: 0.002447941, z: 0.00082335284}
+      rotation: {x: -0.11073107, y: -0.6553719, z: -0.5502174, w: 0.50545734}
+      scale: {x: 0.99999994, y: 0.9999998, z: 0.9999999}
+    - name: unused gdu capillary rf3 end
+      parentName: capillary 8
+      position: {x: -0.00019585862, y: 0.0012138933, z: -0.000009031593}
+      rotation: {x: -0.27399966, y: 0.122134805, z: 0.8438222, w: 0.44493988}
+      scale: {x: 1.0000002, y: 1, z: 0.99999994}
+    - name: unused gdu capillary rf3 end_end
+      parentName: unused gdu capillary rf3 end
+      position: {x: -0, y: 0.0002394869, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: capillary 5
+      parentName: unused gd head def
+      position: {x: -0.00046217427, y: 0.003056844, z: -0.0004413404}
+      rotation: {x: -0.21131708, y: 0.18722682, z: 0.14876792, w: 0.9477127}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: unused gdu capillary l5 end
+      parentName: capillary 5
+      position: {x: 0.000103582715, y: 0.001381492, z: -0.00019053034}
+      rotation: {x: -0.47794035, y: -0.022149984, z: -0.24380425, w: 0.8435887}
+      scale: {x: 0.9999999, y: 1, z: 0.99999994}
+    - name: unused gdu capillary l5 end_end
+      parentName: unused gdu capillary l5 end
+      position: {x: -0, y: 0.00023948941, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: capillary 2
+      parentName: unused gd head def
+      position: {x: -0.000923014, y: 0.0017794068, z: -0.0014857327}
+      rotation: {x: -0.7226285, y: 0.22254014, z: 0.16049154, w: 0.6344497}
+      scale: {x: 1, y: 0.9999999, z: 0.99999994}
+    - name: unused gdu capillary bl7 end
+      parentName: capillary 2
+      position: {x: 0.00011954021, y: 0.0019570147, z: 0.00005604632}
+      rotation: {x: 0.111464344, y: -0.039016236, z: -0.26535785, w: 0.9568901}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gdu capillary bl7 end_end
+      parentName: unused gdu capillary bl7 end
+      position: {x: -0, y: 0.00023949263, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: capillary 3
+      parentName: unused gd head def
+      position: {x: 0.0008246245, y: 0.002836479, z: -0.000873363}
+      rotation: {x: -0.3975461, y: -0.23679034, z: -0.21118611, w: 0.86098075}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gdu capillary br6 end
+      parentName: capillary 3
+      position: {x: -0.00014162644, y: 0.0016463187, z: -0.00011884756}
+      rotation: {x: -0.29189572, y: 0.049585655, z: 0.31142592, w: 0.9029685}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: unused gdu capillary br6 end_end
+      parentName: unused gdu capillary br6 end
+      position: {x: -0, y: 0.00023949053, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: capillary 1
+      parentName: unused gd head def
+      position: {x: 0.0007805351, y: 0.001442226, z: -0.0016984184}
+      rotation: {x: -0.7800462, y: -0.14591524, z: -0.14867753, w: 0.5900268}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: unused gdu capillary b8 end
+      parentName: capillary 1
+      position: {x: -0.00009575724, y: 0.00213953, z: 0.00008317267}
+      rotation: {x: 0.17516655, y: 0.025015349, z: 0.21259616, w: 0.96098584}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gdu capillary b8 end_end
+      parentName: unused gdu capillary b8 end
+      position: {x: -0, y: 0.00023948909, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head ear left 1
+      parentName: unused gd head def
+      position: {x: -0.0011603491, y: 0.0007189922, z: 0.00021686818}
+      rotation: {x: -0.47042415, y: 0.31258205, z: 0.24429807, w: 0.7882335}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: head ear left 2
+      parentName: head ear left 1
+      position: {x: -0.000048187114, y: 0.00024344766, z: -0.00042286076}
+      rotation: {x: 0.7795205, y: -0.18479708, z: 0.5630984, w: -0.20277615}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999964}
+    - name: unused gdu ear l lobe end
+      parentName: head ear left 2
+      position: {x: -7.4505804e-11, y: 0.00080659427, z: -8.5681673e-10}
+      rotation: {x: 0.4440366, y: -0.5241676, z: 0.71090424, w: 0.15064907}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000001}
+    - name: unused gdu ear l lobe end_end
+      parentName: unused gdu ear l lobe end
+      position: {x: -0, y: 0.000050000013, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head ear left 3
+      parentName: head ear left 1
+      position: {x: 0.000048185557, y: 0.0016137938, z: 0.00042286149}
+      rotation: {x: 0.26410586, y: -0.15384494, z: -0.074271254, w: 0.9492437}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: unused gdu ear l top end
+      parentName: head ear left 3
+      position: {x: 3.8417054e-11, y: 0.00080659636, z: -0.0000000013271346}
+      rotation: {x: -0.494524, y: 0.2872616, z: 0.13798754, w: 0.8086323}
+      scale: {x: 0.99999994, y: 1, z: 0.9999999}
+    - name: unused gdu ear l top end_end
+      parentName: unused gdu ear l top end
+      position: {x: -0, y: 0.000049999988, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head ear right 1
+      parentName: unused gd head def
+      position: {x: 0.0011851783, y: 0.00063845975, z: 0.00031323134}
+      rotation: {x: -0.47050655, y: -0.32850307, z: -0.2901747, w: 0.7658381}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: head ear right 2
+      parentName: head ear right 1
+      position: {x: 0.000048011578, y: 0.00024344752, z: -0.00042288765}
+      rotation: {x: 0.7791848, y: 0.18483442, z: -0.56356215, w: -0.20274366}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999964}
+    - name: unused gdu ear r lobe end
+      parentName: head ear right 2
+      position: {x: -0.0000000027753413, y: 0.00080659497, z: 5.7742e-10}
+      rotation: {x: 0.9272062, y: -0.12025681, z: -0.3536466, w: -0.027587034}
+      scale: {x: 0.99999833, y: 0.9999996, z: 0.9999998}
+    - name: unused gdu ear r lobe end_end
+      parentName: unused gdu ear r lobe end
+      position: {x: -0, y: 0.000049999722, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head ear right 3
+      parentName: head ear right 1
+      position: {x: -0.000048011167, y: 0.001613798, z: 0.00042288195}
+      rotation: {x: 0.2641344, y: 0.15389442, z: 0.07417615, w: 0.9492352}
+      scale: {x: 0.9999999, y: 0.99999994, z: 0.99999994}
+    - name: unused gdu ear r top end
+      parentName: head ear right 3
+      position: {x: 2.7474015e-10, y: 0.0008065953, z: -0.0000000021117739}
+      rotation: {x: 0.9440881, y: 0.19810446, z: -0.20791245, w: -0.16194065}
+      scale: {x: 0.99999934, y: 0.9999995, z: 0.99999887}
+    - name: unused gdu ear r top end_end
+      parentName: unused gdu ear r top end
+      position: {x: -0, y: 0.000049999853, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused bone
+      parentName: head neck upper
+      position: {x: 3.623768e-14, y: -0.0000000022611952, z: -2.7105642e-11}
+      rotation: {x: 0.00000006891788, y: -0.0000000011314114, z: -0.0000000010799113, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused g mouth base
+      parentName: unused bone
+      position: {x: 5.9102945e-13, y: 0.00019731217, z: -2.3507596e-12}
+      rotation: {x: 0.7610275, y: -0.00051497744, z: -0.00069675245, w: 0.648719}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head jaw
+      parentName: unused g mouth base
+      position: {x: 0.00000021644878, y: 0.000020302645, z: 0.00012661947}
+      rotation: {x: 0.0055789487, y: 0.000043993234, z: -0.000009292846, w: 0.99998444}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head lip lower center
+      parentName: head jaw
+      position: {x: -0.00000015524165, y: 0.0017727092, z: -0.000095733616}
+      rotation: {x: 0.7449015, y: 0.00042547402, z: -0.00073278736, w: 0.667174}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: head lip shadow
+      parentName: head lip lower center
+      position: {x: 3.2741808e-13, y: 0.00013896004, z: 1.4956356e-11}
+      rotation: {x: 0.00000008195637, y: -1.2732926e-11, z: 7.366907e-11, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd lip shadow end
+      parentName: head lip shadow
+      position: {x: -2.1827872e-13, y: 0.0001389571, z: -5.768399e-10}
+      rotation: {x: 0.00000052154064, y: 1.1823431e-11, z: -1.1823431e-10, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd lip shadow end_end
+      parentName: unused gd lip shadow end
+      position: {x: -0, y: 0.00013896116, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head lip lower left 2
+      parentName: head jaw
+      position: {x: -0.00011049013, y: 0.0017414463, z: -0.0000901834}
+      rotation: {x: -0.23566595, y: 0.91311496, z: -0.084922574, w: 0.32166877}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: unused gd lip low out l end
+      parentName: head lip lower left 2
+      position: {x: -0.0000000081676985, y: 0.0002940534, z: -0.000000010244548}
+      rotation: {x: -0.38625005, y: 0.6549615, z: -0.6414585, w: -0.101820655}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1.0000001}
+    - name: unused gd lip low out l end_end
+      parentName: unused gd lip low out l end
+      position: {x: -0, y: 0.00005000007, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head lip lower left 3
+      parentName: head jaw
+      position: {x: -0.0001596694, y: 0.0017054561, z: -0.000083910505}
+      rotation: {x: -0.32443112, y: 0.9179304, z: -0.08528895, w: 0.21183491}
+      scale: {x: 1, y: 0.9999998, z: 1.0000001}
+    - name: unused gd lip low end l end
+      parentName: head lip lower left 3
+      position: {x: 0.0000000033341347, y: 0.00028539123, z: 0.000000006677583}
+      rotation: {x: -0.023346664, y: 0.61870235, z: 0.686774, w: -0.38079363}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused gd lip low end l end_end
+      parentName: unused gd lip low end l end
+      position: {x: -0, y: 0.000050001097, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head lip lower right 2
+      parentName: head jaw
+      position: {x: 0.00011019706, y: 0.001741447, z: -0.0000905385}
+      rotation: {x: 0.23551986, y: 0.91261595, z: -0.08531448, w: -0.3230852}
+      scale: {x: 0.99999994, y: 0.9999996, z: 0.99999994}
+    - name: unused gd lip low out r end
+      parentName: head lip lower right 2
+      position: {x: 0.0000000028219074, y: 0.00029405465, z: -6.239861e-10}
+      rotation: {x: 0.3837606, y: 0.6682572, z: -0.62779516, w: 0.10969676}
+      scale: {x: 0.99999994, y: 0.9999998, z: 0.99999994}
+    - name: unused gd lip low out r end_end
+      parentName: unused gd lip low out r end
+      position: {x: -0, y: 0.000050000763, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head lip lower right 3
+      parentName: head jaw
+      position: {x: 0.0001593964, y: 0.0017054544, z: -0.00008443999}
+      rotation: {x: 0.32428873, y: 0.91760087, z: -0.08586198, w: -0.21324472}
+      scale: {x: 1, y: 0.9999998, z: 1}
+    - name: unused gd lip low end r end
+      parentName: head lip lower right 3
+      position: {x: 0.0000000054016707, y: 0.00028538986, z: -0.0000000166893}
+      rotation: {x: -0.3839333, y: -0.63463736, z: 0.66855246, w: 0.053556513}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd lip low end r end_end
+      parentName: unused gd lip low end r end
+      position: {x: -0, y: 0.000049999686, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head teeth lower
+      parentName: head jaw
+      position: {x: 0.0000002821689, y: 0.0012876238, z: 0.00017402829}
+      rotation: {x: 0.9351216, y: 0.00023646846, z: -0.00089215947, w: 0.35432574}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: unused gd teeth low end
+      parentName: head teeth lower
+      position: {x: 4.3496582e-12, y: 0.00026261393, z: -0.0000000036820758}
+      rotation: {x: -0.41095752, y: 0.0001515302, z: -0.00053374836, w: 0.91165435}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+    - name: unused gd teeth low end_end
+      parentName: unused gd teeth low end
+      position: {x: -0, y: 0.000049999257, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head chin center
+      parentName: head jaw
+      position: {x: 0.00000069739934, y: 0.0016338616, z: 0.00043011265}
+      rotation: {x: -0.62462896, y: 0.000610805, z: 0.00052425027, w: 0.7809213}
+      scale: {x: 1.0000001, y: 0.99999994, z: 0.99999994}
+    - name: head frown lowlip
+      parentName: head chin center
+      position: {x: -6.5483616e-13, y: 0.00027508006, z: 4.2631995e-11}
+      rotation: {x: 3.1086245e-14, y: -2.0372681e-10, z: -4.1836756e-11, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd frown lowlip end
+      parentName: head frown lowlip
+      position: {x: 3.6379787e-14, y: 0.00027508804, z: -0.000000001461072}
+      rotation: {x: -0.06178253, y: 0.000022403317, z: 0.000026858357, w: 0.9980897}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+    - name: unused gd frown lowlip end_end
+      parentName: unused gd frown lowlip end
+      position: {x: -0, y: 0.000050000763, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head chin left
+      parentName: head jaw
+      position: {x: -0.0007974866, y: 0.00059382326, z: 0.000111052905}
+      rotation: {x: 0.9326495, y: -0.3539971, z: 0.03214019, w: 0.0617897}
+      scale: {x: 1.0000006, y: 1.0000004, z: 1.0000001}
+    - name: unused gd era l end
+      parentName: head chin left
+      position: {x: 5.5879353e-11, y: 0.0012005237, z: -0.0000000012473902}
+      rotation: {x: 0.0000009881333, y: -0.0000004081521, z: 0.000000088431996, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 1.0000001}
+    - name: unused gd era l end_end
+      parentName: unused gd era l end
+      position: {x: -0, y: 0.0012005239, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head chin right
+      parentName: head jaw
+      position: {x: 0.0007978425, y: 0.00059382326, z: 0.000108465385}
+      rotation: {x: 0.93258786, y: 0.35408163, z: -0.033883523, w: 0.061303187}
+      scale: {x: 0.9999999, y: 1.0000001, z: 1}
+    - name: unused gd era r end
+      parentName: head chin right
+      position: {x: -3.1897798e-10, y: 0.0012005238, z: 0.0000000015701516}
+      rotation: {x: 0.64450616, y: 0.2537521, z: 0.3118416, w: 0.6503665}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: unused gd era r end_end
+      parentName: unused gd era r end
+      position: {x: -0, y: 0.00004999993, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head cheek left 2
+      parentName: head jaw
+      position: {x: -0.0006701933, y: 0.0014985768, z: -0.000094513256}
+      rotation: {x: -0.69649714, y: 0.71377844, z: -0.06590711, w: 0.032685336}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: unused gd cheekline l end
+      parentName: head cheek left 2
+      position: {x: 7.706694e-10, y: 0.00067697716, z: 0.0000000033713876}
+      rotation: {x: 0.43005034, y: -0.5138878, z: -0.4754474, w: 0.5700227}
+      scale: {x: 0.9999999, y: 1, z: 0.9999999}
+    - name: unused gd cheekline l end_end
+      parentName: unused gd cheekline l end
+      position: {x: -0, y: 0.000049999515, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head cheek right 2
+      parentName: head jaw
+      position: {x: 0.00066988333, y: 0.001498577, z: -0.00009668581}
+      rotation: {x: 0.69637364, y: 0.71373254, z: -0.06719874, w: -0.03367434}
+      scale: {x: 0.9999999, y: 0.99999976, z: 0.99999994}
+    - name: unused gd cheekline r end
+      parentName: head cheek right 2
+      position: {x: -4.1443854e-10, y: 0.000676976, z: 0.0000000049732622}
+      rotation: {x: 0.42756462, y: 0.5167276, z: 0.51444554, w: 0.5343471}
+      scale: {x: 1, y: 1.0000001, z: 0.99999994}
+    - name: unused gd cheekline r end_end
+      parentName: unused gd cheekline r end
+      position: {x: -0, y: 0.00004999984, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: 'head lip lower left 1 '
+      parentName: head jaw
+      position: {x: -0.000056786295, y: 0.0017615211, z: -0.000093715076}
+      rotation: {x: -0.17158344, y: 0.8018584, z: -0.074608296, w: 0.56746435}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: unused gd lip low in l end
+      parentName: 'head lip lower left 1 '
+      position: {x: -0.0000000036647543, y: 0.00029809578, z: -9.126961e-10}
+      rotation: {x: 0.53860533, y: -0.4793881, z: 0.6478693, w: 0.24567637}
+      scale: {x: 0.9999999, y: 0.99999976, z: 1}
+    - name: unused gd lip low in l end_end
+      parentName: unused gd lip low in l end
+      position: {x: -0, y: 0.00004999924, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head lip lower right 1
+      parentName: head jaw
+      position: {x: 0.000056482062, y: 0.0017615206, z: -0.00009389801}
+      rotation: {x: -0.17149068, y: -0.8007217, z: 0.074821286, w: 0.56906724}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1}
+    - name: unused gd lip low in r end
+      parentName: head lip lower right 1
+      position: {x: -0.000000008889474, y: 0.00029809674, z: 0.0000000030826777}
+      rotation: {x: -0.3123604, y: 0.5831829, z: 0.5503303, w: 0.50937736}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: unused gd lip low in r end_end
+      parentName: unused gd lip low in r end
+      position: {x: -0, y: 0.000049999897, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head lip upper center
+      parentName: unused g mouth base
+      position: {x: -0.0000000015141995, y: 0.0018316839, z: -0.0000008839786}
+      rotation: {x: -0.0016875161, y: -0.0000144506275, z: 0.000002911475, w: 0.99999857}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: unused gd lip up center end
+      parentName: head lip upper center
+      position: {x: -1.0004442e-11, y: 0.000263076, z: -0.000000005678345}
+      rotation: {x: -0.83799374, y: 0.00053179584, z: 0.0007834127, w: 0.54567903}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.9999999}
+    - name: unused gd lip up center end_end
+      parentName: unused gd lip up center end
+      position: {x: -0, y: 0.000049999144, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head lip upper left 2
+      parentName: unused g mouth base
+      position: {x: -0.00011032777, y: 0.0017856164, z: 0.000009427463}
+      rotation: {x: -0.22051516, y: 0.8865847, z: -0.07746639, w: -0.39917368}
+      scale: {x: 1, y: 0.99999994, z: 1.0000001}
+    - name: unused gd lip up out l end
+      parentName: head lip upper left 2
+      position: {x: -0.000000004470348, y: 0.00024362489, z: 0.0000000044517217}
+      rotation: {x: -0.44776002, y: 0.6236671, z: 0.63563156, w: 0.08076385}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused gd lip up out l end_end
+      parentName: unused gd lip up out l end
+      position: {x: -0, y: 0.00005000024, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head lip upper left 3
+      parentName: unused g mouth base
+      position: {x: -0.00015949241, y: 0.0017313622, z: 0.0000239975}
+      rotation: {x: 0.8970499, y: -0.4341936, z: 0.037169006, w: 0.07345659}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: head mouth siwa left
+      parentName: head lip upper left 3
+      position: {x: 6.519258e-11, y: 0.00020332575, z: 5.381298e-10}
+      rotation: {x: 0.0000000020954762, y: 0.000000017811546, z: -1.00953024e-10, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.9999998}
+    - name: unused gd mouth siwa l end
+      parentName: head mouth siwa left
+      position: {x: -5.5879353e-11, y: 0.00020332624, z: 0.000000002986053}
+      rotation: {x: 0.6063825, y: -0.29508588, z: -0.23173149, w: 0.70108855}
+      scale: {x: 1, y: 0.99999976, z: 0.9999998}
+    - name: unused gd mouth siwa l end_end
+      parentName: unused gd mouth siwa l end
+      position: {x: -0, y: 0.000050001123, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head lip upper right 2
+      parentName: unused g mouth base
+      position: {x: 0.00011035938, y: 0.0017856153, z: 0.0000090457}
+      rotation: {x: 0.22034802, y: 0.8871067, z: -0.077941895, w: 0.3980119}
+      scale: {x: 0.9999999, y: 0.99999976, z: 1}
+    - name: unused gd lip up out r end
+      parentName: head lip upper right 2
+      position: {x: 0.000000001946464, y: 0.00024362475, z: -9.406358e-10}
+      rotation: {x: -0.0000035874546, y: -0.000017300248, z: 0.0000031478703, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd lip up out r end_end
+      parentName: unused gd lip up out r end
+      position: {x: -0, y: 0.000243626, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head lip upper right 3
+      parentName: unused g mouth base
+      position: {x: 0.00015957348, y: 0.0017313627, z: 0.000023454075}
+      rotation: {x: 0.89697516, y: 0.43430135, z: -0.038927365, w: 0.07281894}
+      scale: {x: 0.99999976, y: 0.9999997, z: 1}
+    - name: head mouth siwa right
+      parentName: head lip upper right 3
+      position: {x: 3.7252902e-11, y: 0.00020332632, z: 0.0000000016923877}
+      rotation: {x: -0.000000009313226, y: 0.000000045401976, z: 0.00000005194488, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd mouth siwa r end
+      parentName: head mouth siwa right
+      position: {x: -5.5879353e-11, y: 0.00020332605, z: -4.3903128e-10}
+      rotation: {x: -0.0028017499, y: 0.004533213, z: 0.9947424, w: 0.10227012}
+      scale: {x: 1.0000035, y: 1, z: 1}
+    - name: unused gd mouth siwa r end_end
+      parentName: unused gd mouth siwa r end
+      position: {x: -0, y: 0.000050000006, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head teeth upper
+      parentName: unused g mouth base
+      position: {x: -0.000000017155799, y: 0.0013497572, z: -0.0000100347015}
+      rotation: {x: 0.99973696, y: -0.000016870066, z: -0.00097309856, w: -0.022915445}
+      scale: {x: 1, y: 1, z: 1.0000013}
+    - name: unused gd teeth up end
+      parentName: head teeth upper
+      position: {x: -7.2759575e-14, y: 0.00021908048, z: 0.0000000021530424}
+      rotation: {x: -0.000005301088, y: -6.298251e-10, z: -9.208634e-11, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd teeth up end_end
+      parentName: unused gd teeth up end
+      position: {x: -0, y: 0.00021907981, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head nose
+      parentName: unused g mouth base
+      position: {x: -0.00000032187847, y: 0.0018398039, z: -0.00018829151}
+      rotation: {x: 0.88971645, y: -0.00035119374, z: -0.00083655264, w: -0.4565127}
+      scale: {x: 0.99999994, y: 1, z: 0.9999999}
+    - name: head frown nose low left
+      parentName: head nose
+      position: {x: -0.00013294425, y: 0.00014862757, z: 0.000000021171891}
+      rotation: {x: -0.3763793, y: 0.37645996, z: 0.59862757, w: 0.59854954}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: unused gdu frown nose low l end
+      parentName: head frown nose low left
+      position: {x: -1.3380941e-10, y: 0.0001329443, z: 0.000000010810941}
+      rotation: {x: 0.4999189, y: -0.49996203, z: -0.49762407, w: 0.5024832}
+      scale: {x: 1, y: 1.0000001, z: 1.0000002}
+    - name: unused gdu frown nose low l end_end
+      parentName: unused gdu frown nose low l end
+      position: {x: -0, y: 0.000049999308, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head frown nose low right
+      parentName: head nose
+      position: {x: 0.00013294423, y: 0.000148633, z: -0.000000021645144}
+      rotation: {x: -0.3765995, y: -0.37650806, z: -0.5984686, w: 0.59853977}
+      scale: {x: 0.99999994, y: 0.99999976, z: 1}
+    - name: unused gdu frown nose low r end
+      parentName: head frown nose low right
+      position: {x: -5.903303e-11, y: 0.00013294429, z: -0.000000013729336}
+      rotation: {x: -0.4998477, y: -0.5000277, z: 0.49807888, w: 0.5020378}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000002}
+    - name: unused gdu frown nose low r end_end
+      parentName: unused gdu frown nose low r end
+      position: {x: -0, y: 0.00004999914, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head lip upper left 1
+      parentName: unused g mouth base
+      position: {x: -0.00005662847, y: 0.0018052844, z: 0.0000034418372}
+      rotation: {x: 0.09581825, y: -0.77452916, z: 0.06776969, w: 0.6215551}
+      scale: {x: 0.99999994, y: 1, z: 1.0000001}
+    - name: unused gd lip up in l end
+      parentName: head lip upper left 1
+      position: {x: 0.0000000021932647, y: 0.00024338216, z: -9.872019e-10}
+      rotation: {x: 0.22451422, y: 0.63360876, z: -0.44176295, w: 0.5941202}
+      scale: {x: 1, y: 1.0000001, z: 0.9999999}
+    - name: unused gd lip up in l end_end
+      parentName: unused gd lip up in l end
+      position: {x: -0, y: 0.000049999835, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head lip upper right 1
+      parentName: unused g mouth base
+      position: {x: 0.000056639896, y: 0.0018052848, z: 0.0000032486869}
+      rotation: {x: 0.09564967, y: 0.77511024, z: -0.06800732, w: 0.6208303}
+      scale: {x: 0.9999999, y: 1.0000002, z: 1.0000001}
+    - name: unused gd lip up in r end
+      parentName: head lip upper right 1
+      position: {x: -0.0000000069406814, y: 0.00024338302, z: -0.0000000015553087}
+      rotation: {x: 0.32620946, y: -0.5463735, z: 0.54893863, w: 0.54196846}
+      scale: {x: 1, y: 1.0000002, z: 1}
+    - name: unused gd lip up in r end_end
+      parentName: unused gd lip up in r end
+      position: {x: -0, y: 0.000050000286, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused
+      parentName: unused bone
+      position: {x: 7.6383344e-13, y: 0.00074448105, z: -3.6934438e-11}
+      rotation: {x: 0.017428868, y: 0.71243775, z: 0.7012684, w: 0.018748367}
+      scale: {x: 0.99999994, y: 0.9999999, z: 1}
+    - name: unused.001
+      parentName: unused
+      position: {x: -0.00045202786, y: 0.0014612236, z: -0.000047486792}
+      rotation: {x: -0.006500552, y: 0.89992595, z: -0.2227672, w: 0.37478766}
+      scale: {x: 1.0000001, y: 0.9999996, z: 0.99999994}
+    - name: head eyelid lower right 1
+      parentName: unused.001
+      position: {x: -0.00008282436, y: 0.0003089502, z: 0.00012435504}
+      rotation: {x: 0.4680976, y: -0.58225036, z: -0.06311814, w: 0.661729}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: unused gd eyelid lowin r end
+      parentName: head eyelid lower right 1
+      position: {x: -0.0000000011641532, y: 0.00017944405, z: -0.000000005061738}
+      rotation: {x: -0.32395333, y: 0.62952965, z: -0.48424137, w: 0.5140593}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused gd eyelid lowin r end_end
+      parentName: unused gd eyelid lowin r end
+      position: {x: -0, y: 0.000049999155, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyelid upper right 2
+      parentName: unused.001
+      position: {x: -0.00011057105, y: 0.00011905931, z: -0.00018553979}
+      rotation: {x: -0.7671641, y: 0.07633715, z: 0.32359487, w: 0.54856014}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: unused gd eyelid upmid r end
+      parentName: head eyelid upper right 2
+      position: {x: -0.0000000021979212, y: 0.00023419301, z: 1.6763806e-10}
+      rotation: {x: -0.021001458, y: 0.16632886, z: 0.17291304, w: 0.9705641}
+      scale: {x: 0.99999994, y: 0.9999998, z: 1}
+    - name: unused gd eyelid upmid r end_end
+      parentName: unused gd eyelid upmid r end
+      position: {x: -0, y: 0.000049999402, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyelid lower right 2
+      parentName: unused.001
+      position: {x: 0.000088126544, y: 0.00018614554, z: -0.00005350791}
+      rotation: {x: 0.6434175, y: 0.62281364, z: -0.4436338, w: 0.03614274}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: unused gd eyelid lowmid r end
+      parentName: head eyelid lower right 2
+      position: {x: 0.0000000020768494, y: 0.00013294273, z: 0.000000010840594}
+      rotation: {x: 0.00019648024, y: 0.00017403626, z: -0.000045468107, w: 1}
+      scale: {x: 1, y: 0.9999999, z: 0.99999994}
+    - name: unused gd eyelid lowmid r end_end
+      parentName: unused gd eyelid lowmid r end
+      position: {x: -0, y: 0.000049999853, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyelid lower right 3
+      parentName: unused.001
+      position: {x: 0.00025747795, y: 0.000013559433, z: -0.00019602566}
+      rotation: {x: 0.74327344, y: 0.4883275, z: -0.45452067, w: -0.04991907}
+      scale: {x: 1, y: 1, z: 1.0000002}
+    - name: unused gd eyelid lowout r end
+      parentName: head eyelid lower right 3
+      position: {x: -2.6077032e-10, y: 0.00037834168, z: -0.000000004961621}
+      rotation: {x: -0.58663964, y: -0.38341296, z: 0.46203205, w: 0.543484}
+      scale: {x: 0.9999999, y: 0.99999994, z: 0.99999994}
+    - name: unused gd eyelid lowout r end_end
+      parentName: unused gd eyelid lowout r end
+      position: {x: -0, y: 0.000049999664, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyelid upper right 1
+      parentName: unused.001
+      position: {x: -0.00021093334, y: 0.0003125398, z: 0.00011235687}
+      rotation: {x: -0.5472998, y: 0.77069396, z: 0.051247045, w: -0.322285}
+      scale: {x: 0.9999998, y: 0.9999998, z: 0.99999994}
+    - name: unused gd eyelid upin r end
+      parentName: head eyelid upper right 1
+      position: {x: -0.0000000012572855, y: 0.00026022742, z: -0.000000005509937}
+      rotation: {x: 0.5033743, y: -0.5560421, z: 0.5774048, w: -0.32254496}
+      scale: {x: 1.0000001, y: 1.0000004, z: 1.0000002}
+    - name: unused gd eyelid upin r end_end
+      parentName: unused gd eyelid upin r end
+      position: {x: -0, y: 0.000049999708, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyelid upper right 3
+      parentName: unused.001
+      position: {x: 0.00014240522, y: -0.00015295982, z: -0.00046655044}
+      rotation: {x: 0.7828993, y: 0.3218936, z: -0.4304879, w: -0.31326237}
+      scale: {x: 0.9999999, y: 0.9999999, z: 0.9999999}
+    - name: unused gd eyelid upout r end
+      parentName: head eyelid upper right 3
+      position: {x: 0.0000000015646219, y: 0.00060776086, z: -0.000000002980232}
+      rotation: {x: 0.7826311, y: 0.3326641, z: -0.4036671, w: -0.33745536}
+      scale: {x: 1.0000001, y: 0.9999999, z: 0.9999999}
+    - name: unused gd eyelid upout r end_end
+      parentName: unused gd eyelid upout r end
+      position: {x: -0, y: 0.000049999817, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head frown nose right
+      parentName: unused.001
+      position: {x: -0.00014077214, y: 0.00039051747, z: 0.0002987169}
+      rotation: {x: 0.5004491, y: -0.5073185, z: -0.096361846, w: 0.69490504}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: unused gd frown nose r end
+      parentName: head frown nose right
+      position: {x: -0.0000000018222271, y: 0.00037654652, z: 0.000000006118789}
+      rotation: {x: 0.6766247, y: -0.5214985, z: -0.4745763, w: 0.21212189}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused gd frown nose r end_end
+      parentName: unused gd frown nose r end
+      position: {x: -0, y: 0.000049998944, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head cheek shadow right
+      parentName: unused.001
+      position: {x: 0.00008458739, y: 0.00037712956, z: 0.00019393659}
+      rotation: {x: 0.3980511, y: -0.0054224078, z: -0.17647326, w: 0.9002128}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: unused gdu cheek shadow r end
+      parentName: head cheek shadow right
+      position: {x: 0.0000000032130627, y: 0.0002698962, z: 7.4505804e-11}
+      rotation: {x: 0.08958566, y: 0.23462757, z: -0.24738735, w: 0.9358012}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gdu cheek shadow r end_end
+      parentName: unused gdu cheek shadow r end
+      position: {x: -0, y: 0.000050000264, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyesocket right
+      parentName: unused.001
+      position: {x: -0.000027489159, y: 0.0003312284, z: 0.00017225766}
+      rotation: {x: 0.44860142, y: -0.3491131, z: -0.112871, w: 0.814946}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: unused gd eyesocket r end
+      parentName: head eyesocket right
+      position: {x: 3.1199304e-10, y: 0.0002126672, z: 0.000000002742745}
+      rotation: {x: 0.7332626, y: -0.27045676, z: -0.5708703, w: 0.25156757}
+      scale: {x: 0.9999998, y: 1, z: 0.99999994}
+    - name: unused gd eyesocket r end_end
+      parentName: unused gd eyesocket r end
+      position: {x: -0, y: 0.000050000082, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused g eye base l
+      parentName: unused
+      position: {x: 0.0004401866, y: 0.0014626369, z: -0.0000931979}
+      rotation: {x: -0.0064991037, y: 0.8798878, z: -0.22338216, w: -0.4193514}
+      scale: {x: 0.99999994, y: 0.9999994, z: 0.9999998}
+    - name: head eyelid upper left 2
+      parentName: unused g eye base l
+      position: {x: 0.00011030845, y: 0.000119061944, z: -0.00018570453}
+      rotation: {x: -0.7674324, y: -0.076021545, z: -0.3229371, w: 0.54861647}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: unused gd eyelid upmid l end
+      parentName: head eyelid upper left 2
+      position: {x: -0.0000000023841857, y: 0.0002341838, z: -1.3038516e-10}
+      rotation: {x: 0.9747132, y: -0.13913126, z: 0.17475937, w: 0.005984383}
+      scale: {x: 0.9999989, y: 0.99999994, z: 0.9999999}
+    - name: unused gd eyelid upmid l end_end
+      parentName: unused gd eyelid upmid l end
+      position: {x: -0, y: 0.000050000963, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: 'head eyelid lower left 1 '
+      parentName: unused g eye base l
+      position: {x: 0.00008299725, y: 0.00030895154, z: 0.00012424098}
+      rotation: {x: 0.4681569, y: 0.58251923, z: 0.06265231, w: 0.6614946}
+      scale: {x: 1, y: 0.9999998, z: 0.99999994}
+    - name: unused gd eyelid lowin l end
+      parentName: 'head eyelid lower left 1 '
+      position: {x: -2.3515895e-10, y: 0.00017944463, z: -0.0000000019418076}
+      rotation: {x: 0.17918149, y: 0.17918123, z: 0.12576942, w: 0.95915073}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: unused gd eyelid lowin l end_end
+      parentName: unused gd eyelid lowin l end
+      position: {x: -0, y: 0.00005, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyelid lower left 2
+      parentName: unused g eye base l
+      position: {x: -0.000088204295, y: 0.00018614405, z: -0.00005338162}
+      rotation: {x: 0.6438678, y: -0.62279415, z: 0.442986, w: 0.036402877}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: unused gd eyelid lowmid l end
+      parentName: head eyelid lower left 2
+      position: {x: 2.1420418e-10, y: 0.00013294314, z: 0.0000000059325247}
+      rotation: {x: 0.000071218245, y: -0.00006065425, z: 0.0000030901285, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: unused gd eyelid lowmid l end_end
+      parentName: unused gd eyelid lowmid l end
+      position: {x: -0, y: 0.00005000018, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyelid lower left 3
+      parentName: unused g eye base l
+      position: {x: -0.00025775947, y: 0.000013555009, z: -0.00019565504}
+      rotation: {x: 0.74372125, y: -0.48834544, z: 0.45379257, w: -0.04969769}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1}
+    - name: unused gd eyelid lowout l end
+      parentName: head eyelid lower left 3
+      position: {x: -0.0000000021979212, y: 0.00037834197, z: -0.0000000028451903}
+      rotation: {x: -0.0017303528, y: 0.016330533, z: 0.7679873, w: 0.6402545}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd eyelid lowout l end_end
+      parentName: unused gd eyelid lowout l end
+      position: {x: -0, y: 0.00005, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyelid upper left 1
+      parentName: unused g eye base l
+      position: {x: 0.00021108522, y: 0.00031254606, z: 0.00011205822}
+      rotation: {x: 0.5473349, y: 0.7708578, z: 0.05074141, w: 0.3219131}
+      scale: {x: 1, y: 0.9999998, z: 0.99999994}
+    - name: unused gd eyelid upin l end
+      parentName: head eyelid upper left 1
+      position: {x: -5.518086e-10, y: 0.00026022748, z: 0.0000000020558946}
+      rotation: {x: 0.30877298, y: 0.57301754, z: 0.59478486, w: 0.4717428}
+      scale: {x: 0.9999999, y: 0.99999994, z: 0.9999999}
+    - name: unused gd eyelid upin l end_end
+      parentName: unused gd eyelid upin l end
+      position: {x: -0, y: 0.00004999897, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyelid upper left 3
+      parentName: unused g eye base l
+      position: {x: -0.00014306777, y: -0.000152956, z: -0.00046635425}
+      rotation: {x: 0.7832981, y: -0.32204768, z: 0.4297573, w: -0.31311035}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: unused gd eyelid upout l end
+      parentName: head eyelid upper left 3
+      position: {x: -0.0000000055134297, y: 0.00060775666, z: -0.000000012218952}
+      rotation: {x: 0.79454094, y: -0.35291398, z: 0.37163228, w: -0.32564685}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: unused gd eyelid upout l end_end
+      parentName: unused gd eyelid upout l end
+      position: {x: -0, y: 0.000050000566, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head frown nose left
+      parentName: unused g eye base l
+      position: {x: 0.0001412006, y: 0.00039051325, z: 0.00029851455}
+      rotation: {x: 0.50055, y: 0.50761545, z: 0.09585719, w: 0.6946854}
+      scale: {x: 0.99999994, y: 0.9999998, z: 0.9999998}
+    - name: unused gd frown nose l end
+      parentName: head frown nose left
+      position: {x: 0.0000000038237338, y: 0.00037654693, z: 0.000000004665926}
+      rotation: {x: 0.6914081, y: 0.5557034, z: 0.4365839, w: 0.15014398}
+      scale: {x: 1, y: 1.0000004, z: 1.0000001}
+    - name: unused gd frown nose l end_end
+      parentName: unused gd frown nose l end
+      position: {x: -0, y: 0.000049999504, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head cheek shadow left
+      parentName: unused g eye base l
+      position: {x: -0.00008431434, y: 0.00037712522, z: 0.00019406398}
+      rotation: {x: 0.39825615, y: 0.005717007, z: 0.1760402, w: 0.9002051}
+      scale: {x: 1, y: 0.99999994, z: 1.0000001}
+    - name: unused gdu cheek shadow l end
+      parentName: head cheek shadow left
+      position: {x: 0.00000000115484, y: 0.00026989318, z: 0.000000002058223}
+      rotation: {x: 0.90528005, y: 0.13804756, z: 0.29008755, w: 0.27795693}
+      scale: {x: 0.99999994, y: 1, z: 1.0000001}
+    - name: unused gdu cheek shadow l end_end
+      parentName: unused gdu cheek shadow l end
+      position: {x: -0, y: 0.00005000072, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyesocket left
+      parentName: unused g eye base l
+      position: {x: 0.000027735103, y: 0.00033122423, z: 0.00017221918}
+      rotation: {x: 0.44872743, y: 0.3494286, z: 0.11240288, w: 0.8148061}
+      scale: {x: 1, y: 1.0000001, z: 0.99999994}
+    - name: unused gd eyesocket l end
+      parentName: head eyesocket left
+      position: {x: -0.0000000031129457, y: 0.0002126726, z: -0.0000000045774504}
+      rotation: {x: -0.15495051, y: -0.4694059, z: 0.40967432, w: 0.76669127}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: unused gd eyesocket l end_end
+      parentName: unused gd eyesocket l end
+      position: {x: -0, y: 0.000049998973, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyebrow left 5
+      parentName: unused
+      position: {x: 0.0010730015, y: 0.0016013533, z: 0.00020671883}
+      rotation: {x: -0.018695826, y: -0.14595266, z: -0.7316778, w: 0.66557944}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd mayu 5 l end
+      parentName: head eyebrow left 5
+      position: {x: -0.000000002980232, y: 0.0010955278, z: -0.000000006109476}
+      rotation: {x: 0.6575608, y: -0.5098841, z: 0.3751568, w: -0.40852094}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd mayu 5 l end_end
+      parentName: unused gd mayu 5 l end
+      position: {x: -0, y: 0.000050000835, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyebrow left 3
+      parentName: unused
+      position: {x: 0.00059871504, y: 0.0017540841, z: 0.000048034766}
+      rotation: {x: -0.016959209, y: -0.079042435, z: -0.66193783, w: 0.7451866}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: unused gd mayu 3 l end
+      parentName: head eyebrow left 3
+      position: {x: -7.636845e-10, y: 0.0006052417, z: -0.000000008884817}
+      rotation: {x: 0.53797567, y: -0.5262463, z: 0.5151526, w: -0.41020098}
+      scale: {x: 1, y: 1.0000002, z: 1.0000001}
+    - name: unused gd mayu 3 l end_end
+      parentName: unused gd mayu 3 l end
+      position: {x: -0, y: 0.00005000007, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyebrow right 5
+      parentName: unused
+      position: {x: -0.0010114878, y: 0.0015980485, z: 0.0003134973}
+      rotation: {x: 0.018710025, y: 0.18452643, z: 0.7335064, w: 0.6538871}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: unused gd mayu 5 r end
+      parentName: head eyebrow right 5
+      position: {x: 3.9115547e-10, y: 0.0010620912, z: 4.0978193e-10}
+      rotation: {x: 0.51634985, y: 0.529404, z: 0.28546703, w: 0.60960877}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: unused gd mayu 5 r end_end
+      parentName: unused gd mayu 5 r end
+      position: {x: -0, y: 0.000049999016, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyebrow right 3
+      parentName: unused
+      position: {x: -0.0005962154, y: 0.0017521904, z: 0.00010924837}
+      rotation: {x: 0.016968088, y: 0.11596148, z: 0.663506, w: 0.73893493}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd mayu 3 r end
+      parentName: head eyebrow right 3
+      position: {x: 7.264316e-10, y: 0.00061047607, z: -0.000000007636845}
+      rotation: {x: 0.5283822, y: 0.5209013, z: -0.48274726, w: -0.46521965}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: unused gd mayu 3 r end_end
+      parentName: unused gd mayu 3 r end
+      position: {x: -0, y: 0.000049999664, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyebrow right 1
+      parentName: unused
+      position: {x: -0.00017521247, y: 0.0018767146, z: -0.00011398561}
+      rotation: {x: 0.010632858, y: -0.52117324, z: 0.3960177, w: 0.75593346}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: unused gd mayu 1 r end
+      parentName: head eyebrow right 1
+      position: {x: -0.000000008223578, y: 0.00028732722, z: -0.0000000036507843}
+      rotation: {x: 0.10251854, y: -0.5190774, z: 0.5207427, w: 0.6699818}
+      scale: {x: 0.99999994, y: 1, z: 0.9999999}
+    - name: unused gd mayu 1 r end_end
+      parentName: unused gd mayu 1 r end
+      position: {x: -0, y: 0.000050000097, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyebrow left 1
+      parentName: unused
+      position: {x: 0.00015671249, y: 0.0018772414, z: -0.00013099177}
+      rotation: {x: -0.010523251, y: 0.5712184, z: -0.39009652, w: 0.7220966}
+      scale: {x: 1, y: 1.0000002, z: 1.0000001}
+    - name: unused gd mayu 1 l end
+      parentName: head eyebrow left 1
+      position: {x: -0.0000000043981707, y: 0.00028423144, z: 0.0000000020861626}
+      rotation: {x: 0.6754202, y: -0.39155823, z: -0.6230382, w: 0.048094634}
+      scale: {x: 1, y: 0.9999999, z: 1}
+    - name: unused gd mayu 1 l end_end
+      parentName: unused gd mayu 1 l end
+      position: {x: -0, y: 0.000050000686, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyebrow left 4
+      parentName: unused
+      position: {x: 0.0008020994, y: 0.001692389, z: 0.00011847392}
+      rotation: {x: -0.017934047, y: -0.122126654, z: -0.7012698, w: 0.7021283}
+      scale: {x: 1, y: 0.9999999, z: 1}
+    - name: unused gd mayu 4 l end
+      parentName: head eyebrow left 4
+      position: {x: -4.656613e-10, y: 0.00081090373, z: 0.0000000012293457}
+      rotation: {x: -0.4921522, y: 0.5831724, z: 0.46990794, w: -0.44371483}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000002}
+    - name: unused gd mayu 4 l end_end
+      parentName: unused gd mayu 4 l end
+      position: {x: -0, y: 0.00004999975, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyebrow right 4
+      parentName: unused
+      position: {x: -0.00079114106, y: 0.0016898637, z: 0.00020009445}
+      rotation: {x: 0.017933818, y: 0.15680653, z: 0.7024078, w: 0.6940558}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.9999999}
+    - name: unused gd mayu 4 r end
+      parentName: head eyebrow right 4
+      position: {x: 7.8696755e-10, y: 0.0008161189, z: 0.0000000072084365}
+      rotation: {x: 0.5048386, y: 0.5794231, z: 0.39001814, w: 0.5072403}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+    - name: unused gd mayu 4 r end_end
+      parentName: unused gd mayu 4 r end
+      position: {x: -0, y: 0.000049999082, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyebrow left 2
+      parentName: unused
+      position: {x: 0.0003945616, y: 0.001824121, z: -0.00003715522}
+      rotation: {x: -0.014789772, y: 0.05574413, z: -0.5731128, w: 0.81744456}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: unused gd mayu 2 l end
+      parentName: head eyebrow left 2
+      position: {x: -5.7742e-10, y: 0.00042184308, z: 0.0000000036461278}
+      rotation: {x: -0.42442188, y: 0.56938934, z: 0.58746165, w: -0.3880086}
+      scale: {x: 0.9999999, y: 0.99999994, z: 0.99999994}
+    - name: unused gd mayu 2 l end_end
+      parentName: unused gd mayu 2 l end
+      position: {x: -0, y: 0.000049999315, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyebrow right 2
+      parentName: unused
+      position: {x: -0.0004020586, y: 0.0018228582, z: 0.000003653845}
+      rotation: {x: 0.014831782, y: -0.013602563, z: 0.5761443, w: 0.8171002}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: unused gd mayu 2 r end
+      parentName: head eyebrow right 2
+      position: {x: -6.1467287e-10, y: 0.00042684085, z: 0.0000000074040143}
+      rotation: {x: 0.38775152, y: 0.51136285, z: 0.6476728, w: 0.41070297}
+      scale: {x: 0.99999994, y: 1.0000001, z: 1.0000001}
+    - name: unused gd mayu 2 r end_end
+      parentName: unused gd mayu 2 r end
+      position: {x: -0, y: 0.000050001065, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head cheek left 1
+      parentName: unused
+      position: {x: 0.0008255016, y: 0.0014637072, z: -0.00021134334}
+      rotation: {x: -0.020409977, y: 0.13688889, z: -0.7889047, w: 0.59872717}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: unused gd cheekbone l end
+      parentName: head cheek left 1
+      position: {x: 8.5681673e-10, y: 0.00087904587, z: -0.000000007264316}
+      rotation: {x: -0.47868943, y: 0.43287772, z: -0.44427425, w: 0.6213644}
+      scale: {x: 1.0000001, y: 0.99999994, z: 0.99999994}
+    - name: unused gd cheekbone l end_end
+      parentName: unused gd cheekbone l end
+      position: {x: -0, y: 0.00005000047, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head cheek right 1
+      parentName: unused
+      position: {x: -0.00084740086, y: 0.0014610556, z: -0.00012564336}
+      rotation: {x: 0.020396378, y: -0.10562863, z: 0.78941065, w: 0.6043653}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: unused gd cheekbone r end
+      parentName: head cheek right 1
+      position: {x: -0.0000000013411044, y: 0.0008840968, z: -0.0000000054016707}
+      rotation: {x: -0.462686, y: -0.42784917, z: 0.48736647, w: 0.6044342}
+      scale: {x: 0.9999999, y: 0.99999994, z: 1}
+    - name: unused gd cheekbone r end_end
+      parentName: unused gd cheekbone r end
+      position: {x: -0, y: 0.000049999566, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyebrow center
+      parentName: unused
+      position: {x: -0.000015233536, y: 0.0018561808, z: -0.00023993598}
+      rotation: {x: -0.0023704674, y: 0.99796265, z: -0.05894743, w: -0.024293723}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: head frown eyebrow center
+      parentName: head eyebrow center
+      position: {x: 4.110916e-12, y: 0.000049781378, z: -7.072594e-10}
+      rotation: {x: 0.00000008007015, y: -0.00000036597476, z: 0.000000008309144, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd frown miken m end
+      parentName: head frown eyebrow center
+      position: {x: -3.277819e-11, y: 0.00013294439, z: -0.000000008628731}
+      rotation: {x: -0.00006620225, y: -0.0000014918387, z: 0.00000017578714, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused gd frown miken m end_end
+      parentName: unused gd frown miken m end
+      position: {x: -0, y: 0.000083163024, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head pupils root
+      parentName: unused bone
+      position: {x: -3.912248e-13, y: 0.0007311883, z: -1.1059995e-10}
+      rotation: {x: 0.70709115, y: -0.004770099, z: -0.0048717344, w: 0.70708954}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: head eyeball right
+      parentName: head pupils root
+      position: {x: 0.00007423585, y: 0.00030185172, z: -0.0000010092083}
+      rotation: {x: 0.11803223, y: 0.98916805, z: -0.008633589, w: 0.08683587}
+      scale: {x: 1, y: 1.0000004, z: 1.0000001}
+    - name: head pupil right
+      parentName: head eyeball right
+      position: {x: 1.11758706e-10, y: 0.0014145427, z: 4.703179e-10}
+      rotation: {x: 0.0000000023283064, y: -0.00000004505273, z: 0.00000002537854, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd pupil r end
+      parentName: head pupil right
+      position: {x: 3.72529e-10, y: 0.0014145412, z: 0.0000000028312206}
+      rotation: {x: 0.13871415, y: 0.4792341, z: 0.8646516, w: 0.058912165}
+      scale: {x: 0.99999994, y: 1.0000002, z: 1.0000001}
+    - name: unused gd pupil r end_end
+      parentName: unused gd pupil r end
+      position: {x: -0, y: 0.000050000366, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: head eyeball left
+      parentName: head pupils root
+      position: {x: -0.00007423585, y: 0.00030183513, z: 0.000001012445}
+      rotation: {x: -0.118162304, y: 0.98792607, z: -0.0069838385, w: -0.09995507}
+      scale: {x: 1, y: 0.99999976, z: 1.0000001}
+    - name: head pupil left
+      parentName: head eyeball left
+      position: {x: -3.7252902e-11, y: 0.0014145557, z: -0.0000000016391277}
+      rotation: {x: -0.000000006519258, y: -0.000000017578714, z: 0.000000012805685, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd pupil l end
+      parentName: head pupil left
+      position: {x: 0.0000000021606683, y: 0.0014145555, z: -0.0000000132573765}
+      rotation: {x: 0.013237808, y: -0.6745336, z: 0.7282414, w: -0.1203897}
+      scale: {x: 1, y: 1.0000002, z: 0.99999994}
+    - name: unused gd pupil l end_end
+      parentName: unused gd pupil l end
+      position: {x: -0, y: 0.000050000213, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: turban root
+      parentName: head neck upper
+      position: {x: -0.0000000013355749, y: 0.001329544, z: 0.0000000023478923}
+      rotation: {x: 1, y: -0.0000014352306, z: -0.0002501766, w: 0.000002578534}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd turban def end
+      parentName: turban root
+      position: {x: -0.000000005151587, y: -0.001329454, z: -0.000000009296373}
+      rotation: {x: 1, y: -0.0000022797083, z: -0.00025053424, w: -0.000004129185}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd turban def end_end
+      parentName: unused gd turban def end
+      position: {x: -0, y: 0.002259975, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd neck scl
+      parentName: head neck lower
+      position: {x: -7.2901686e-14, y: -0.0000000011579032, z: -1.0777839e-10}
+      rotation: {x: 1, y: -0.00000009053604, z: -0.00024946136, w: -0.00000007552048}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd neck scl end
+      parentName: unused gd neck scl
+      position: {x: 1.730882e-13, y: 0.0011300223, z: 4.3309e-12}
+      rotation: {x: -0.000000033538175, y: -0.000000039972633, z: -0.000000045324214, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd neck scl end_end
+      parentName: unused gd neck scl end
+      position: {x: -0, y: 0.001130021, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm left shoulder 1
+      parentName: spine upper
+      position: {x: -0.00008209623, y: 0.0017906456, z: 0.0016860279}
+      rotation: {x: -0.28031567, y: 0.27032238, z: 0.61258876, w: 0.68781096}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1}
+    - name: arm left shoulder 2
+      parentName: arm left shoulder 1
+      position: {x: -0.00042638934, y: 0.004097484, z: -0.000116591895}
+      rotation: {x: -0.014938615, y: 0.014949718, z: 0.05158739, w: 0.99844486}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: arm left elbow
+      parentName: arm left shoulder 2
+      position: {x: 7.566996e-12, y: 0.004520092, z: 8.6282853e-10}
+      rotation: {x: -0.00000082537576, y: 0.0000008261916, z: -0.000000009990288, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: arm left wrist
+      parentName: arm left elbow
+      position: {x: -5.820766e-13, y: 0.003988318, z: 3.660989e-10}
+      rotation: {x: -0.14655346, y: 0.14659157, z: 0.22700182, w: 0.95157933}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: arm left finger 2a
+      parentName: arm left wrist
+      position: {x: 0.0000046449154, y: 0.0016795956, z: 0.00009516857}
+      rotation: {x: 0.11958842, y: -0.14442208, z: -0.20779952, w: 0.96003133}
+      scale: {x: 0.99999994, y: 1, z: 0.9999998}
+    - name: arm left finger 2b
+      parentName: arm left finger 2a
+      position: {x: -6.009941e-11, y: 0.00089870056, z: 9.829818e-11}
+      rotation: {x: -0.0000034114332, y: 0.0000034929499, z: -0.000000121303, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: arm left finger 2c
+      parentName: arm left finger 2b
+      position: {x: -1.0055373e-10, y: 0.00056170125, z: -2.8760042e-10}
+      rotation: {x: -1.445155e-11, y: 3.2365222e-12, z: 1.2310149e-12, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused bip index 2 l end
+      parentName: arm left finger 2c
+      position: {x: -0.000000001067383, y: 0.00056168105, z: -0.0000000026659837}
+      rotation: {x: 0.059925057, y: -0.059668336, z: 0.99621403, w: 0.020158645}
+      scale: {x: 0.9999997, y: 1, z: 0.9999981}
+    - name: unused bip index 2 l end_end
+      parentName: unused bip index 2 l end
+      position: {x: -0, y: 0.000050000224, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm left finger 3a
+      parentName: arm left wrist
+      position: {x: 0.00047819174, y: 0.0015054407, z: 0.0002425299}
+      rotation: {x: 0.11958747, y: -0.14441909, z: -0.20779994, w: 0.96003187}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: arm left finger 3b
+      parentName: arm left finger 3a
+      position: {x: -3.3178366e-11, y: 0.0009937603, z: 0.0000000015327168}
+      rotation: {x: -0.0000017717374, y: 0.0000018683487, z: -0.000000014066401, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.9999999}
+    - name: arm left finger 3c
+      parentName: arm left finger 3b
+      position: {x: -5.820766e-13, y: 0.00060489174, z: 8.678398e-10}
+      rotation: {x: 3.606626e-11, y: 4.6025406e-12, z: -7.4784623e-13, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused bip middle 2 l end
+      parentName: arm left finger 3c
+      position: {x: -0, y: 0.0006049025, z: 0.000000010401391}
+      rotation: {x: 0.33208048, y: -0.3320695, z: -0.12624085, w: 0.8737939}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: unused bip middle 2 l end_end
+      parentName: unused bip middle 2 l end
+      position: {x: -0, y: 0.000050000785, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd fist l
+      parentName: arm left wrist
+      position: {x: 0.0006645363, y: 0.0013076658, z: 0.00027142515}
+      rotation: {x: -0.21086514, y: -0.0040466893, z: 0.8584721, w: -0.46748823}
+      scale: {x: 0.9999998, y: 1, z: 1}
+    - name: arm left finger 4a
+      parentName: unused gd fist l
+      position: {x: -0.000026447042, y: 0.00025788887, z: 0.00000003304856}
+      rotation: {x: -0.021714838, y: -0.012552822, z: 0.75795263, w: 0.6518272}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: arm left finger 4b
+      parentName: arm left finger 4a
+      position: {x: -5.8207657e-12, y: 0.0008987088, z: 4.7718912e-11}
+      rotation: {x: 0.0000031843529, y: -0.000003184979, z: -0.0000000080885165, w: 1}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1.0000001}
+    - name: arm left finger 4c
+      parentName: arm left finger 4b
+      position: {x: -0, y: 0.00056169106, z: -1.8428635e-11}
+      rotation: {x: 1.7506887e-11, y: -1.3749892e-11, z: 5.8832947e-12, w: 1}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+    - name: unused bip ring 2 l end
+      parentName: arm left finger 4c
+      position: {x: 1.9354046e-11, y: 0.0005616911, z: -0.000000002402744}
+      rotation: {x: 0.44580236, y: -0.44556418, z: 0.72455037, w: -0.27885407}
+      scale: {x: 1, y: 0.9999996, z: 0.99999976}
+    - name: unused bip ring 2 l end_end
+      parentName: unused bip ring 2 l end
+      position: {x: -0, y: 0.000049999897, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm left finger 5a
+      parentName: unused gd fist l
+      position: {x: 0.000026445432, y: 0.00075845775, z: -0.000000030632943}
+      rotation: {x: -0.021712268, y: -0.012552962, z: 0.75795245, w: 0.65182745}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.9999999}
+    - name: arm left finger 5b
+      parentName: arm left finger 5a
+      position: {x: 8.1490726e-12, y: 0.00069131114, z: 0.0000000010495387}
+      rotation: {x: 0.000002758407, y: -0.0000027605915, z: -0.000000072615144, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: arm left finger 5c
+      parentName: arm left finger 5b
+      position: {x: 2.7648639e-11, y: 0.00043207183, z: 8.248298e-10}
+      rotation: {x: 1.0509815e-11, y: 7.744916e-12, z: 1.6804336e-11, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused bip pinky 2 l end
+      parentName: arm left finger 5c
+      position: {x: -8.3382475e-11, y: 0.00043206947, z: 8.247389e-10}
+      rotation: {x: 0.00012081557, y: 0.00013269944, z: 0.99891096, w: 0.04665677}
+      scale: {x: 1.0000187, y: 1.0000001, z: 1}
+    - name: unused bip pinky 2 l end_end
+      parentName: unused bip pinky 2 l end
+      position: {x: -0, y: 0.000050000086, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm left finger 1a
+      parentName: arm left wrist
+      position: {x: -0.00048283732, y: 0.00060955365, z: -0.00033770662}
+      rotation: {x: -0.21357639, y: 0.8370219, z: 0.031452578, w: 0.5027825}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: arm left finger 1b
+      parentName: arm left finger 1a
+      position: {x: 6.027585e-10, y: 0.0007345118, z: -2.7648639e-11}
+      rotation: {x: 0.00000053458405, y: -0.0000025524482, z: 0.0000026705818, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1.0000001}
+    - name: arm left finger 1c
+      parentName: arm left finger 1b
+      position: {x: -0.0000000017275488, y: 0.0005616875, z: 3.5506674e-11}
+      rotation: {x: 9.2663666e-10, y: -3.1832319e-12, z: -2.0463633e-11, w: 1}
+      scale: {x: 0.99999994, y: 0.9999999, z: 0.99999994}
+    - name: unused bip thumb 2 l end
+      parentName: arm left finger 1c
+      position: {x: 0.000000001849694, y: 0.000561687, z: -0.0000000010101939}
+      rotation: {x: -0.11953389, y: 0.25706458, z: -0.26112762, w: 0.92273605}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused bip thumb 2 l end_end
+      parentName: unused bip thumb 2 l end
+      position: {x: -0, y: 0.000050000683, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm left elbow adj 2
+      parentName: arm left elbow
+      position: {x: 2.6193446e-12, y: 0.000009306569, z: -0.000000001964545}
+      rotation: {x: 0.00025076797, y: -1.0028419e-11, z: 1, w: 0.000000043711392}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused gp lowarm up l
+      parentName: arm left elbow adj 2
+      position: {x: 5.4278644e-11, y: -0.00013294569, z: 0.000000009540726}
+      rotation: {x: 0.00023313529, y: -2.4007815e-11, z: 1, w: 0.000000043711392}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused gp lowarm up l end
+      parentName: unused gp lowarm up l
+      position: {x: 3.6379786e-13, y: 0.00013294331, z: 5.8657856e-11}
+      rotation: {x: -0.000017634968, y: 4.826361e-11, z: -0.000000018537428, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1.0000001}
+    - name: unused gp lowarm up l end_end
+      parentName: unused gp lowarm up l end
+      position: {x: -0, y: 0.000132944, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm left elbow adj 4
+      parentName: arm left elbow
+      position: {x: 3.5797712e-11, y: 0.0038886077, z: 0.000000006267455}
+      rotation: {x: 0.00022087836, y: 1.0191196e-10, z: 1, w: -0.00000004371141}
+      scale: {x: 0.99999994, y: 1.0000001, z: 0.99999994}
+    - name: unused gp lowarm low l
+      parentName: arm left elbow adj 4
+      position: {x: 1.4915713e-10, y: 0.00013293963, z: -0.0000000065963692}
+      rotation: {x: 0.000017640234, y: -0.000011954149, z: 0.00000027888672, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: unused gp lowarm low l end
+      parentName: unused gp lowarm low l
+      position: {x: -1.8335413e-11, y: 0.00013295018, z: 6.667551e-10}
+      rotation: {x: 2.5894837e-12, y: 6.3717915e-12, z: 4.147793e-12, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: unused gp lowarm low l end_end
+      parentName: unused gp lowarm low l end
+      position: {x: -0, y: 0.00013295055, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm left elbow adj 3
+      parentName: arm left elbow
+      position: {x: 1.7607816e-11, y: 0.0019489676, z: 9.566702e-10}
+      rotation: {x: 0.00025033022, y: 1.31342905e-11, z: 1, w: -0.000000043711392}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused gp lowarm mid l
+      parentName: arm left elbow adj 3
+      position: {x: 9.356881e-11, y: 0.00013295049, z: 0.0000000054615428}
+      rotation: {x: 0.00000866449, y: 0.000008520741, z: 0.00000026226377, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused gp lowarm mid l end
+      parentName: unused gp lowarm mid l
+      position: {x: -2.6047928e-11, y: 0.00013294037, z: -0.0000000014839951}
+      rotation: {x: -1.7510435e-12, y: 2.0357047e-12, z: -1.7637445e-11, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: unused gp lowarm mid l end_end
+      parentName: unused gp lowarm mid l end
+      position: {x: -0, y: 0.00013293981, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm left shoulder adj 3
+      parentName: arm left shoulder 2
+      position: {x: -5.4387782e-11, y: 0.0004520113, z: 0.0000000060994623}
+      rotation: {x: 0.000251483, y: 1.1561864e-11, z: 1, w: -0.000000043711392}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused gp uparm up l
+      parentName: arm left shoulder adj 3
+      position: {x: -1.0761141e-10, y: -0.00013294439, z: -0.0000000069606174}
+      rotation: {x: 0.0002688861, y: 1.5815757e-10, z: 1, w: -0.00000004371143}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused gp uparm up l end
+      parentName: unused gp uparm up l
+      position: {x: 5.1732056e-11, y: 0.0001329453, z: 0.0000000014069064}
+      rotation: {x: 0.000017406153, y: 2.7203129e-11, z: 0.00000026116163, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused gp uparm up l end_end
+      parentName: unused gp uparm up l end
+      position: {x: -0, y: 0.00013294489, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm left shoulder adj 5
+      parentName: arm left shoulder 2
+      position: {x: -4.0236044e-11, y: 0.0037516751, z: 0.0000000038657797}
+      rotation: {x: 0.0002501725, y: 9.179862e-13, z: 1, w: -0.00000004371139}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused gp uparm low l
+      parentName: arm left shoulder adj 5
+      position: {x: -2.750312e-11, y: 0.00013294363, z: 0.000000003930927}
+      rotation: {x: -0.000026373953, y: -0.000028331579, z: 0.00000026431482, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused gp uparm low l end
+      parentName: unused gp uparm low l
+      position: {x: -1.6807462e-11, y: 0.00013294439, z: 7.763174e-10}
+      rotation: {x: -2.6374462e-11, y: 2.8661518e-12, z: 1.5274892e-11, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: unused gp uparm low l end_end
+      parentName: unused gp uparm low l end
+      position: {x: -0, y: 0.000132944, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm left elbow adj 1
+      parentName: arm left shoulder 2
+      position: {x: -3.0049706e-11, y: 0.004429691, z: 0.0000000045818704}
+      rotation: {x: 0.00023155475, y: -7.847758e-11, z: 1, w: -0.000000043711367}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused gp elbow l
+      parentName: arm left elbow adj 1
+      position: {x: -1.3009412e-10, y: 0.00013294478, z: -0.0000000036766776}
+      rotation: {x: -0.000026373986, y: -0.000046949353, z: -0.000000007824602, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1.0000001}
+    - name: unused gp elbow l end
+      parentName: unused gp elbow l
+      position: {x: -1.6734702e-11, y: 0.00013294393, z: -8.95061e-10}
+      rotation: {x: -1.1826096e-11, y: 3.19762e-11, z: -6.5512045e-12, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: unused gp elbow l end_end
+      parentName: unused gp elbow l end
+      position: {x: -0, y: 0.000132944, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm left shoulder adj 4
+      parentName: arm left shoulder 2
+      position: {x: -2.8594512e-11, y: 0.0022148523, z: 0.0000000027161877}
+      rotation: {x: 0.00025172465, y: 1.2391753e-11, z: 1, w: -0.000000043711392}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused gp uparm mid l
+      parentName: arm left shoulder adj 4
+      position: {x: -5.7261786e-11, y: 0.00013294436, z: -6.976097e-10}
+      rotation: {x: 0.000018460254, y: 0.000018060671, z: -0.000000028306173, w: 1}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused gp uparm mid l end
+      parentName: unused gp uparm mid l
+      position: {x: -2.1245795e-11, y: 0.00013294403, z: 7.1743217e-10}
+      rotation: {x: 6.8081096e-11, y: -8.1756815e-12, z: 3.688161e-11, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1.0000001}
+    - name: unused gp uparm mid l end_end
+      parentName: unused gp uparm mid l end
+      position: {x: -0, y: 0.000132944, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd shldrhalf l
+      parentName: arm left shoulder 1
+      position: {x: -0.00042638934, y: 0.004097484, z: -0.000116591895}
+      rotation: {x: 0.14846984, y: -0.106481425, z: 0.9540233, w: 0.23760884}
+      scale: {x: 1.0000008, y: 1.0000001, z: 1}
+    - name: arm left shoulder adj 2
+      parentName: unused gd shldrhalf l
+      position: {x: 0.000044595916, y: -0.000021873004, z: 0.00012331778}
+      rotation: {x: 0.2470587, y: 0.07186067, z: 0.96630716, w: -0.0069695213}
+      scale: {x: 1.0000001, y: 1, z: 1.0000011}
+    - name: unused gp shldrhalf l end
+      parentName: arm left shoulder adj 2
+      position: {x: 0.000019376967, y: 0.00004053017, z: 0.00012512645}
+      rotation: {x: 0.2470588, y: 0.0718608, z: 0.9663071, w: 0.0069691795}
+      scale: {x: 1.0000001, y: 1, z: 1.0000036}
+    - name: unused gp shldrhalf l end_end
+      parentName: unused gp shldrhalf l end
+      position: {x: -0, y: 0.0008791772, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm left shoulder adj 1
+      parentName: arm left shoulder 1
+      position: {x: -0.000013754439, y: 0.00013217708, z: -0.0000037658174}
+      rotation: {x: 0.03231135, y: -0.00044529221, z: 0.99947673, w: 0.0014417885}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: unused gp clavicle l end
+      parentName: arm left shoulder adj 1
+      position: {x: -0.00027719885, y: 0.0026426655, z: 0.000095421514}
+      rotation: {x: 0.050067693, y: 0.019397376, z: 0.996299, w: 0.06712077}
+      scale: {x: 0.99998367, y: 0.9999999, z: 0.99999785}
+    - name: unused gp clavicle l end_end
+      parentName: unused gp clavicle l end
+      position: {x: -0, y: 0.0021031615, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape shoulder paulder left
+      parentName: arm left shoulder 1
+      position: {x: -0.0003163559, y: 0.0030400832, z: -0.000086419335}
+      rotation: {x: 0.06374839, y: -0.028947642, z: 0.99397635, w: 0.08431595}
+      scale: {x: 1.0000007, y: 1, z: 1}
+    - name: cape shoulder paulder left adj
+      parentName: cape shoulder paulder left
+      position: {x: 0.0024056043, y: 0.00080094644, z: -0.0016758338}
+      rotation: {x: -0.2994457, y: -0.47968686, z: 0.7604711, w: -0.3192436}
+      scale: {x: 1.0000001, y: 1.0000002, z: 1}
+    - name: unused gd mnt spaulder support lf end
+      parentName: cape shoulder paulder left adj
+      position: {x: -0.00036614935, y: 0.0024922786, z: -0.0017003986}
+      rotation: {x: -0.2994457, y: -0.47968733, z: 0.76047087, w: 0.31924355}
+      scale: {x: 1, y: 0.9999999, z: 0.99999994}
+    - name: unused gd mnt spaulder support lf end_end
+      parentName: unused gd mnt spaulder support lf end
+      position: {x: -0, y: 0.0018467177, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape left adj 2
+      parentName: arm left shoulder 1
+      position: {x: -0.0008145459, y: 0.00782756, z: -0.00022264151}
+      rotation: {x: -0.041962337, y: 0.041609384, z: 0.13152519, w: 0.9895499}
+      scale: {x: 1, y: 1.0000001, z: 0.99999994}
+    - name: cape left adj 1
+      parentName: cape left adj 2
+      position: {x: -0.000020976253, y: -0.00013105205, z: -0.000007703261}
+      rotation: {x: -0.04889279, y: -0.0010355397, z: 0.998798, w: 0.0033127954}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: unused gd mnt uparm l end
+      parentName: cape left adj 1
+      position: {x: 0.000020747482, y: 0.00013120414, z: -0.0000053970257}
+      rotation: {x: -0.048894692, y: -0.0010370805, z: 0.99879795, w: -0.0033128127}
+      scale: {x: 0.9999999, y: 1, z: 1}
+    - name: unused gd mnt uparm l end_end
+      parentName: unused gd mnt uparm l end
+      position: {x: -0, y: 0.003087816, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape left 1a
+      parentName: arm left shoulder 1
+      position: {x: 0.0007427453, y: 0.0074347835, z: 0.00020301038}
+      rotation: {x: -0.5360702, y: 0.46964368, z: -0.47698724, w: 0.51434106}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape left 1b
+      parentName: cape left 1a
+      position: {x: 2.9309374e-10, y: 0.0029247745, z: -9.909854e-11}
+      rotation: {x: 0.00000027474505, y: -0.0000000853753, z: 0.0000002156526, w: 1}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.9999999}
+    - name: cape left 1c
+      parentName: cape left 1b
+      position: {x: 3.338937e-10, y: 0.0039883396, z: -1.5905242e-10}
+      rotation: {x: -0.00000013924374, y: 0.00000022096177, z: -0.00000022442569, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: cape left 1d
+      parentName: cape left 1c
+      position: {x: 2.3050233e-10, y: 0.0039883475, z: 5.3842087e-12}
+      rotation: {x: 0.0000000125618485, y: -0.00000022080613, z: 0.00000022433736, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: cape left 1e
+      parentName: cape left 1d
+      position: {x: 3.3705874e-10, y: 0.003988343, z: -5.4278644e-11}
+      rotation: {x: -4.766712e-10, y: -5.9117164e-12, z: 1.0459191e-11, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: unused gd mnt slb5 end
+      parentName: cape left 1e
+      position: {x: 0.0000000021251616, y: 0.0039883424, z: 4.5547493e-11}
+      rotation: {x: 0.21650325, y: 0.41279483, z: -0.419421, w: 0.7789819}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: unused gd mnt slb5 end_end
+      parentName: unused gd mnt slb5 end
+      position: {x: -0, y: 0.00004999974, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm right shoulder 1
+      parentName: spine upper
+      position: {x: 0.00008275467, y: 0.001790637, z: 0.0016859889}
+      rotation: {x: -0.27923742, y: -0.27349934, z: -0.61958134, w: 0.68069345}
+      scale: {x: 0.99999994, y: 0.99999994, z: 1}
+    - name: arm right shoulder 2
+      parentName: arm right shoulder 1
+      position: {x: 0.00033998134, y: 0.004105765, z: -0.00010901749}
+      rotation: {x: -0.01380859, y: -0.013799975, z: -0.041099273, w: 0.99896437}
+      scale: {x: 1, y: 1.0000001, z: 0.99999994}
+    - name: arm right elbow
+      parentName: arm right shoulder 2
+      position: {x: -1.2369128e-12, y: 0.0045200926, z: -3.826608e-10}
+      rotation: {x: 0.000000528136, y: 0.000000530095, z: -0.0000000059758345, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: arm right wrist
+      parentName: arm right elbow
+      position: {x: 2.3137544e-11, y: 0.00398831, z: 3.0769115e-10}
+      rotation: {x: -0.14667967, y: -0.14664137, z: -0.22692013, w: 0.95157164}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: unused gd fist r
+      parentName: arm right wrist
+      position: {x: -0.0006643719, y: 0.0013076676, z: 0.00027182305}
+      rotation: {x: 0.21133791, y: -0.0040232837, z: 0.85834944, w: 0.46750012}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: arm right finger 4a
+      parentName: unused gd fist r
+      position: {x: 0.000026452573, y: 0.00025788808, z: 0.000000012833479}
+      rotation: {x: -0.02208486, y: 0.01255833, z: -0.75793564, w: 0.6518345}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1}
+    - name: arm right finger 4b
+      parentName: arm right finger 4a
+      position: {x: 5.2386893e-12, y: 0.00089870143, z: 0.00000000271197}
+      rotation: {x: -0.0000031829306, y: -0.0000031832492, z: 0.000000034452484, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 1.0000001}
+    - name: arm right finger 4c
+      parentName: arm right finger 4b
+      position: {x: -2.7648639e-12, y: 0.00056169106, z: 4.2209194e-10}
+      rotation: {x: 1.3189452e-12, y: -5.424994e-12, z: -6.426859e-12, w: 1}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: unused bip ring 2 r end
+      parentName: arm right finger 4c
+      position: {x: -5.5297277e-12, y: 0.0005616923, z: -0.000000009114663}
+      rotation: {x: -0.4957421, y: -0.49591562, z: 0.43829682, w: 0.56231964}
+      scale: {x: 0.99999994, y: 1.0000002, z: 1}
+    - name: unused bip ring 2 r end_end
+      parentName: unused bip ring 2 r end
+      position: {x: -0, y: 0.000050000966, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm right finger 5a
+      parentName: unused gd fist r
+      position: {x: -0.000026452763, y: 0.00075845595, z: -0.0000000124523645}
+      rotation: {x: -0.02209428, y: 0.012554963, z: -0.7579334, w: 0.6518369}
+      scale: {x: 1.0000001, y: 1, z: 0.99999994}
+    - name: arm right finger 5b
+      parentName: arm right finger 5a
+      position: {x: 1.542503e-11, y: 0.00069131015, z: 0.0000000036718848}
+      rotation: {x: 0.00001517233, y: 0.0000151776385, z: 0.000000020774113, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 1.0000001}
+    - name: arm right finger 5c
+      parentName: arm right finger 5b
+      position: {x: 2.0227162e-11, y: 0.00043206106, z: 8.8020896e-10}
+      rotation: {x: -3.0403235e-11, y: -1.902567e-11, z: -6.6417982e-12, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused bip pinky 2 r end
+      parentName: arm right finger 5c
+      position: {x: 9.1531546e-11, y: 0.00043207064, z: -0.000000006269365}
+      rotation: {x: -0.33291355, y: -0.33298463, z: 0.124089755, w: 0.8734366}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: unused bip pinky 2 r end_end
+      parentName: unused bip pinky 2 r end
+      position: {x: -0, y: 0.000050000566, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm right finger 3a
+      parentName: arm right wrist
+      position: {x: -0.0004780429, y: 0.0015054393, z: 0.00024281956}
+      rotation: {x: 0.11970292, y: 0.14446816, z: 0.20773302, w: 0.9600246}
+      scale: {x: 1, y: 0.9999999, z: 0.99999994}
+    - name: arm right finger 3b
+      parentName: arm right finger 3a
+      position: {x: 3.7834978e-11, y: 0.0009937603, z: -6.8584993e-10}
+      rotation: {x: -0.0000060941, y: -0.0000060799375, z: -0.00000012356512, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1}
+    - name: arm right finger 3c
+      parentName: arm right finger 3b
+      position: {x: 1.10594554e-11, y: 0.0006049015, z: -8.159986e-10}
+      rotation: {x: 4.0056803e-13, y: 3.9968034e-13, z: 4.243716e-12, w: 1}
+      scale: {x: 1.0000001, y: 1.0000001, z: 1}
+    - name: unused bip middle 2 r end
+      parentName: arm right finger 3c
+      position: {x: -2.3428584e-11, y: 0.0006049016, z: 0.000000008720726}
+      rotation: {x: 0.49814394, y: 0.4980751, z: 0.5019812, w: 0.5017855}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: unused bip middle 2 r end_end
+      parentName: unused bip middle 2 r end
+      position: {x: -0, y: 0.000050000286, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm right finger 2a
+      parentName: arm right wrist
+      position: {x: -0.000004587695, y: 0.0016795993, z: 0.00009517059}
+      rotation: {x: 0.11970289, y: 0.14446516, z: 0.20773382, w: 0.9600249}
+      scale: {x: 0.99999994, y: 1, z: 0.9999998}
+    - name: arm right finger 2b
+      parentName: arm right finger 2a
+      position: {x: 7.436028e-11, y: 0.0008986977, z: 0.0000000013059253}
+      rotation: {x: 0.000005561372, y: 0.000005554709, z: -0.00000015819512, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1.0000001}
+    - name: arm right finger 2c
+      parentName: arm right finger 2b
+      position: {x: 4.3510227e-11, y: 0.00056169083, z: -0.0000000013841781}
+      rotation: {x: 1.9694468e-11, y: -1.6502353e-12, z: -4.778401e-13, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1.0000001}
+    - name: unused bip index 2 r end
+      parentName: arm right finger 2c
+      position: {x: -9.253563e-10, y: 0.00056169083, z: -0.000000003768673}
+      rotation: {x: -0.39467734, y: -0.3948723, z: 0.58663446, w: 0.58665645}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: unused bip index 2 r end_end
+      parentName: unused bip index 2 r end
+      position: {x: -0, y: 0.000049999082, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm right finger 1a
+      parentName: arm right wrist
+      position: {x: 0.00048263138, y: 0.0006095565, z: -0.00033800077}
+      rotation: {x: -0.21359947, y: -0.8370553, z: -0.03129456, w: 0.5027269}
+      scale: {x: 0.9999999, y: 1, z: 1}
+    - name: arm right finger 1b
+      parentName: arm right finger 1a
+      position: {x: -0.0000000014470061, y: 0.0007345086, z: -2.1827873e-11}
+      rotation: {x: -0.00000043491877, y: -0.0000015929927, z: 0.0000016240035, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: arm right finger 1c
+      parentName: arm right finger 1b
+      position: {x: -5.1719323e-10, y: 0.0005616922, z: -3.1432135e-11}
+      rotation: {x: -4.5744386e-10, y: -7.958079e-12, z: 6.707523e-12, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: unused bip thumb 2 r end
+      parentName: arm right finger 1c
+      position: {x: -0.0000000017093953, y: 0.000561687, z: 0.0000000011950032}
+      rotation: {x: 0.93875074, y: -0.17694394, z: 0.17952783, w: 0.23496328}
+      scale: {x: 1.0000002, y: 1, z: 1.0000002}
+    - name: unused bip thumb 2 r end_end
+      parentName: unused bip thumb 2 r end
+      position: {x: -0, y: 0.000050000635, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm right elbow adj 2
+      parentName: arm right elbow
+      position: {x: 1.3875251e-10, y: 0.0000093056415, z: 0.000000002644092}
+      rotation: {x: 0.0002513668, y: 1.373317e-11, z: 1, w: -0.000000043711392}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp lowarm up r
+      parentName: arm right elbow adj 2
+      position: {x: 6.19184e-11, y: -0.00013294416, z: 0.0000000011776501}
+      rotation: {x: 0.0002423985, y: 2.175613e-10, z: 1, w: -0.000000043711438}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp lowarm up r end
+      parentName: unused gp lowarm up r
+      position: {x: 1.4551915e-11, y: 0.00013294419, z: -5.683978e-10}
+      rotation: {x: 0.000008967063, y: 1.5313972e-11, z: 0.0000004088649, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: unused gp lowarm up r end_end
+      parentName: unused gp lowarm up r end
+      position: {x: -0, y: 0.000132944, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm right elbow adj 4
+      parentName: arm right elbow
+      position: {x: 5.7771104e-11, y: 0.0038886105, z: 0.0000000062701746}
+      rotation: {x: 0.00028097196, y: 7.477632e-11, z: 1, w: 0.00000007549788}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: unused gp lowarm low r
+      parentName: arm right elbow adj 4
+      position: {x: -1.2281816e-10, y: 0.00013295007, z: -0.000000012455511}
+      rotation: {x: -0.000008963654, y: 0.000038861108, z: -0.00000013675191, w: 1}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: unused gp lowarm low r end
+      parentName: unused gp lowarm low r
+      position: {x: -7.421477e-12, y: 0.00013294189, z: 9.485484e-10}
+      rotation: {x: -6.248335e-12, y: 7.460699e-12, z: -4.0252246e-12, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp lowarm low r end_end
+      parentName: unused gp lowarm low r end
+      position: {x: -0, y: 0.00013293981, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm right elbow adj 3
+      parentName: arm right elbow
+      position: {x: 4.0599843e-11, y: 0.0019489607, z: -0.000000001502658}
+      rotation: {x: 0.00025062947, y: -1.9062796e-11, z: 1, w: 0.000000043711395}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp lowarm mid r
+      parentName: arm right elbow adj 3
+      position: {x: -6.228219e-11, y: 0.0001329407, z: 0.000000008432443}
+      rotation: {x: -0.000017939306, y: 0.000017493327, z: -0.00000014687208, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: unused gp lowarm mid r end
+      parentName: unused gp lowarm mid r
+      position: {x: -2.4592736e-11, y: 0.00013295127, z: -7.945709e-10}
+      rotation: {x: -1.0079271e-10, y: 3.7783106e-12, z: 6.6471264e-12, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: unused gp lowarm mid r end_end
+      parentName: unused gp lowarm mid r end
+      position: {x: -0, y: 0.00013295055, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm right shoulder adj 5
+      parentName: arm right shoulder 2
+      position: {x: 7.014023e-11, y: 0.003751676, z: 0.000000006148375}
+      rotation: {x: 0.00025638053, y: 3.51528e-11, z: 1, w: -0.0000000437114}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp uparm low r
+      parentName: arm right shoulder adj 5
+      position: {x: 1.0608346e-10, y: 0.00013294423, z: -0.000000013378539}
+      rotation: {x: -0.000009496365, y: 0.000013744305, z: -0.00000015470569, w: 1}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1}
+    - name: unused gp uparm low r end
+      parentName: unused gp uparm low r
+      position: {x: -2.2555468e-11, y: 0.000132945, z: -9.011273e-11}
+      rotation: {x: -4.9900528e-11, y: -1.07354126e-11, z: -2.2206237e-11, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: unused gp uparm low r end_end
+      parentName: unused gp uparm low r end
+      position: {x: -0, y: 0.00013294519, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm right elbow adj 1
+      parentName: arm right shoulder 2
+      position: {x: 7.1595424e-11, y: 0.0044296905, z: -0.0000000041021484}
+      rotation: {x: 0.00023156214, y: 1.7078955e-10, z: 1, w: 0.000000043711346}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp elbow r
+      parentName: arm right elbow adj 1
+      position: {x: 1.1139491e-10, y: 0.00013294301, z: 0.000000011315851}
+      rotation: {x: -0.000018463346, y: -0.0000021084488, z: -0.000000024718684, w: 1}
+      scale: {x: 1.0000001, y: 0.99999994, z: 1}
+    - name: unused gp elbow r end
+      parentName: unused gp elbow r
+      position: {x: -3.1941453e-11, y: 0.00013294515, z: -8.896586e-10}
+      rotation: {x: 1.5627943e-11, y: -1.0766055e-11, z: -7.9127815e-12, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: unused gp elbow r end_end
+      parentName: unused gp elbow r end
+      position: {x: -0, y: 0.00013294519, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm right shoulder adj 4
+      parentName: arm right shoulder 2
+      position: {x: -1.7680576e-11, y: 0.0022148525, z: -0.00000000224456}
+      rotation: {x: 0.0002517276, y: -1.5916452e-11, z: 1, w: 0.000000043711392}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp uparm mid r
+      parentName: arm right shoulder adj 4
+      position: {x: -8.600182e-11, y: 0.00013294556, z: 0.000000010707763}
+      rotation: {x: -0.000018462184, y: 0.000018056042, z: -0.000000015607167, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: unused gp uparm mid r end
+      parentName: unused gp uparm mid r
+      position: {x: 3.783498e-12, y: 0.00013294416, z: -6.8005646e-10}
+      rotation: {x: -6.2012617e-12, y: -3.490097e-12, z: 6.6400214e-12, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: unused gp uparm mid r end_end
+      parentName: unused gp uparm mid r end
+      position: {x: -0, y: 0.000132944, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm right shoulder adj 3
+      parentName: arm right shoulder 2
+      position: {x: -2.7139322e-11, y: 0.00045201188, z: 0.0000000039023234}
+      rotation: {x: 0.00025265804, y: 7.524566e-12, z: 1, w: -0.000000043711392}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp uparm up r
+      parentName: arm right shoulder adj 3
+      position: {x: -2.561137e-11, y: -0.00013294409, z: -0.0000000012812051}
+      rotation: {x: 0.00027903178, y: -2.5401015e-10, z: 1, w: 0.00000004371146}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: unused gp uparm up r end
+      parentName: unused gp uparm up r
+      position: {x: 2.5320333e-11, y: 0.00013294407, z: -1.166245e-10}
+      rotation: {x: -0.000026372098, y: 4.6558313e-11, z: -0.00000044643997, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp uparm up r end_end
+      parentName: unused gp uparm up r end
+      position: {x: -0, y: 0.000132944, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd shldrhalf r
+      parentName: arm right shoulder 1
+      position: {x: 0.00033998134, y: 0.004105765, z: -0.00010901749}
+      rotation: {x: -0.13087176, y: -0.0951224, z: 0.9664463, w: -0.19951425}
+      scale: {x: 1.0000008, y: 1, z: 1.0000001}
+    - name: arm right shoulder adj 2
+      parentName: unused gd shldrhalf r
+      position: {x: -0.00003874324, y: -0.00002135165, z: 0.00012537408}
+      rotation: {x: -0.2350983, y: 0.07640923, z: 0.96895206, w: 0.004719537}
+      scale: {x: 1.0000002, y: 1.0000002, z: 1.0000018}
+    - name: unused gp shldrhalf r end
+      parentName: arm right shoulder adj 2
+      position: {x: -0.00002217656, y: 0.00004112994, z: 0.00012444957}
+      rotation: {x: -0.23511, y: 0.07640163, z: 0.96894985, w: -0.004720381}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.99999696}
+    - name: unused gp shldrhalf r end_end
+      parentName: unused gp shldrhalf r end
+      position: {x: -0, y: 0.000828138, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: arm right shoulder adj 1
+      parentName: arm right shoulder 1
+      position: {x: 0.00001096725, y: 0.00013244372, z: -0.0000035154808}
+      rotation: {x: -0.028986504, y: -0.00040577003, z: 0.9995791, w: -0.0011504032}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp clavicle r end
+      parentName: arm right shoulder adj 1
+      position: {x: 0.00022092697, y: 0.0026483112, z: 0.0000852545}
+      rotation: {x: -0.04585958, y: 0.018012697, z: 0.99732834, w: -0.05393154}
+      scale: {x: 1.0000043, y: 0.99999994, z: 1.0000006}
+    - name: unused gp clavicle r end_end
+      parentName: unused gp clavicle r end
+      position: {x: -0, y: 0.0020857316, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape shoulder paulder right
+      parentName: arm right shoulder 1
+      position: {x: 0.0002522467, y: 0.0030462241, z: -0.00008079967}
+      rotation: {x: -0.05675899, y: -0.026087333, z: 0.99573624, w: -0.0678767}
+      scale: {x: 1.0000029, y: 1, z: 1.0000004}
+    - name: cape shoulder paulder right adj
+      parentName: cape shoulder paulder right
+      position: {x: -0.0024611375, y: 0.00065126584, z: -0.0016599756}
+      rotation: {x: 0.31797355, y: -0.46936226, z: 0.763466, w: 0.30937305}
+      scale: {x: 0.99999976, y: 0.99999976, z: 0.9999999}
+    - name: unused gd mnt spaulder support rf end
+      parentName: cape shoulder paulder right adj
+      position: {x: 0.0003175558, y: 0.0025206816, z: -0.0016679883}
+      rotation: {x: 0.31797424, y: -0.469362, z: 0.7634655, w: -0.30937374}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: unused gd mnt spaulder support rf end_end
+      parentName: unused gd mnt spaulder support rf end
+      position: {x: -0, y: 0.0018260723, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape right 1a
+      parentName: arm right shoulder 1
+      position: {x: -0.000592228, y: 0.0074069677, z: 0.00018981422}
+      rotation: {x: -0.5296659, y: -0.47516653, z: 0.48286375, w: 0.5104051}
+      scale: {x: 0.99999994, y: 1, z: 0.9999999}
+    - name: cape right 1b
+      parentName: cape right 1a
+      position: {x: 1.9517755e-10, y: 0.0029247873, z: -3.0267983e-11}
+      rotation: {x: 0.000000022356161, y: -0.00000014569025, z: 0.00000019178947, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape right 1c
+      parentName: cape right 1b
+      position: {x: -4.9758453e-10, y: 0.0039883316, z: -2.7212082e-11}
+      rotation: {x: -0.000000037253862, y: 0.00000022122344, z: -0.00000022476127, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape right 1d
+      parentName: cape right 1c
+      position: {x: -4.7217324e-10, y: 0.0039883475, z: -6.228219e-11}
+      rotation: {x: 0.000000026076075, y: -0.00000022091581, z: 0.00000022443066, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape right 1e
+      parentName: cape right 1d
+      position: {x: -4.856156e-10, y: 0.003988341, z: -1.8626451e-11}
+      rotation: {x: 9.303669e-10, y: 1.7053026e-12, z: 1.6939339e-11, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd mnt srb5 end
+      parentName: cape right 1e
+      position: {x: 0.0000000013031239, y: 0.0039883433, z: -4.467438e-11}
+      rotation: {x: 0.05363516, y: 0.23763682, z: -0.24143371, w: 0.9393411}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: unused gd mnt srb5 end_end
+      parentName: unused gd mnt srb5 end
+      position: {x: -0, y: 0.000049999875, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape right adj 2
+      parentName: arm right shoulder 1
+      position: {x: 0.0006494784, y: 0.007843379, z: -0.00020817926}
+      rotation: {x: -0.038194645, y: -0.037946776, z: -0.10516257, w: 0.9929965}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape right adj 1
+      parentName: cape right adj 2
+      position: {x: 0.000016877651, y: -0.0001316887, z: -0.000006874186}
+      rotation: {x: 0.045183256, y: -0.00095367525, z: 0.9989747, w: -0.0026839324}
+      scale: {x: 1.0000002, y: 1, z: 0.99999994}
+    - name: unused gd mnt uparm r end
+      parentName: cape right adj 1
+      position: {x: -0.000016711316, y: 0.00013179153, z: -0.00000509378}
+      rotation: {x: 0.04518209, y: -0.0009525209, z: 0.9989747, w: 0.0026838665}
+      scale: {x: 1.0000002, y: 1, z: 1}
+    - name: unused gd mnt uparm r end_end
+      parentName: unused gd mnt uparm r end
+      position: {x: -0, y: 0.0030671807, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: chest adj
+      parentName: spine upper
+      position: {x: -6.2755134e-13, y: 0.0000000012164103, z: 6.163072e-10}
+      rotation: {x: 0.99999994, y: 2.7571612e-11, z: -0.00036759785, w: 0.000000075497894}
+      scale: {x: 0.99999994, y: 1, z: 0.99999994}
+    - name: unused gd chest scl end
+      parentName: chest adj
+      position: {x: 0.0000006825771, y: 0.0013429757, z: 0.0012645022}
+      rotation: {x: 0.957226, y: 0.00004395939, z: -0.00037127946, w: 0.2893413}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: unused gd chest scl end_end
+      parentName: unused gd chest scl end
+      position: {x: -0, y: 0.002282782, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape front root
+      parentName: spine upper
+      position: {x: 0.00000040797931, y: 0.002226267, z: 0.0020961824}
+      rotation: {x: 0.987679, y: -0.00004238014, z: -0.0004591211, w: 0.1564927}
+      scale: {x: 1.0000001, y: 1, z: 0.99999887}
+    - name: cape middle 1a
+      parentName: cape front root
+      position: {x: 0.0000014593868, y: -0.003626041, z: 0.0019866086}
+      rotation: {x: 0.50966436, y: 0.00015377095, z: -0.0002833588, w: 0.8603733}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: cape middle 1b
+      parentName: cape middle 1a
+      position: {x: 7.2759575e-14, y: 0.0031906855, z: -4.1134596e-10}
+      rotation: {x: 0.00000006519255, y: -2.9069724e-10, z: 1.9133495e-10, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape middle 1c
+      parentName: cape middle 1b
+      position: {x: -5.820766e-13, y: 0.003988339, z: 1.4954224e-10}
+      rotation: {x: -0.00000002188611, y: 2.617071e-10, z: -3.117293e-10, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape middle 1d
+      parentName: cape middle 1c
+      position: {x: 7.275957e-13, y: 0.003988352, z: -1.4638146e-10}
+      rotation: {x: 0.00000019045545, y: -2.2578206e-10, z: 2.1873348e-10, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape middle 1e
+      parentName: cape middle 1d
+      position: {x: 2.910383e-13, y: 0.003988331, z: -3.2527155e-11}
+      rotation: {x: -4.6568793e-10, y: 1.3983481e-11, z: -2.1486812e-11, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd mnt bm5 end
+      parentName: cape middle 1e
+      position: {x: 1.6007107e-12, y: 0.003988333, z: -0.0000000012085536}
+      rotation: {x: -0.14055777, y: 0.00031229472, z: -0.00028220375, w: 0.99007237}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: unused gd mnt bm5 end_end
+      parentName: unused gd mnt bm5 end
+      position: {x: -0, y: 0.00004999987, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape front right
+      parentName: cape front root
+      position: {x: 0.0017543392, y: 0.0030193715, z: -0.00071567274}
+      rotation: {x: 0.3505099, y: 0.8879551, z: -0.23495777, w: 0.18295716}
+      scale: {x: 1, y: 0.99999976, z: 0.99999994}
+    - name: unused gd mnt eri fr end
+      parentName: cape front right
+      position: {x: -0.0000000025331974, y: 0.0024763113, z: -0.000000013448298}
+      rotation: {x: -0.2022497, y: -0.63432217, z: 0.6720873, w: 0.324082}
+      scale: {x: 1, y: 1, z: 0.9999999}
+    - name: unused gd mnt eri fr end_end
+      parentName: unused gd mnt eri fr end
+      position: {x: -0, y: 0.000050000417, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape front left
+      parentName: cape front root
+      position: {x: -0.0017553887, y: 0.0030193732, z: -0.00071309257}
+      rotation: {x: -0.35074794, y: 0.88787174, z: -0.23460189, w: -0.183362}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused gd mnt eri fl end
+      parentName: cape front left
+      position: {x: -4.4703483e-10, y: 0.0024763113, z: -0.0000000017136335}
+      rotation: {x: -0.0000004954636, y: 0.0000009397044, z: -0.000000035390254, w: 1}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: unused gd mnt eri fl end_end
+      parentName: unused gd mnt eri fl end
+      position: {x: -0, y: 0.002476311, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape front center
+      parentName: cape front root
+      position: {x: -0.00000040971716, y: 0.00328704, z: -0.00055784703}
+      rotation: {x: -0.14502159, y: -0.0003178251, z: 0.0001530969, w: 0.98942846}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd mnt eri fm end
+      parentName: cape front center
+      position: {x: -3.921741e-11, y: 0.0019438693, z: 0.0000000037150374}
+      rotation: {x: 0.57308406, y: -0.00758218, z: 0.00039768327, w: 0.8194614}
+      scale: {x: 0.99999994, y: 1, z: 1.0000001}
+    - name: unused gd mnt eri fm end_end
+      parentName: unused gd mnt eri fm end
+      position: {x: -0, y: 0.000049999184, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: scarf adj
+      parentName: spine upper
+      position: {x: 0.00000032789848, y: 0.0017906999, z: 0.0016860681}
+      rotation: {x: 0.43576255, y: 0.00004219466, z: -0.00006459531, w: 0.90006167}
+      scale: {x: 1, y: 1.0000001, z: 1.0000001}
+    - name: scarf front
+      parentName: scarf adj
+      position: {x: 0.00000028061842, y: 0.0014979693, z: 0.002775767}
+      rotation: {x: 0.7852318, y: -0.00024279453, z: -0.00038728045, w: 0.6192017}
+      scale: {x: 1, y: 0.9999999, z: 0.9999999}
+    - name: unused gd mnt eri f end
+      parentName: scarf front
+      position: {x: -1.3722455e-10, y: 0.002854453, z: 0.00000000213948}
+      rotation: {x: -0.111240014, y: 0.97397226, z: -0.19615522, w: -0.02295148}
+      scale: {x: 0.99999994, y: 0.99999976, z: 1}
+    - name: unused gd mnt eri f end_end
+      parentName: unused gd mnt eri f end
+      position: {x: -0, y: 0.000050000155, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: scarf back
+      parentName: scarf adj
+      position: {x: -0.00000028000616, y: 0.0022115589, z: -0.00277201}
+      rotation: {x: -0.70096016, y: -0.000049533734, z: 0.00011948877, w: 0.7132005}
+      scale: {x: 0.9999999, y: 0.99999994, z: 0.99999994}
+    - name: unused gd mnt eri b end
+      parentName: scarf back
+      position: {x: -1.3667886e-10, y: 0.0027724244, z: 1.1584568e-10}
+      rotation: {x: -0.006798704, y: 0.08940366, z: 0.99311066, w: 0.07544532}
+      scale: {x: 0.99999946, y: 0.99999994, z: 0.9999993}
+    - name: unused gd mnt eri b end_end
+      parentName: unused gd mnt eri b end
+      position: {x: -0, y: 0.000049999875, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: scarf right
+      parentName: scarf adj
+      position: {x: 0.001874514, y: 0.0024723716, z: -0.0000020684429}
+      rotation: {x: -0.45765325, y: -0.53857607, z: -0.45751423, w: 0.53960174}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: unused gd mnt eri r end
+      parentName: scarf right
+      position: {x: -0.0000000014633406, y: 0.0018997813, z: -0.0000000019744038}
+      rotation: {x: -0.11483418, y: -0.000000026017894, z: 0.7067654, w: 0.69806576}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: unused gd mnt eri r end_end
+      parentName: unused gd mnt eri r end
+      position: {x: -0, y: 0.000050000024, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: scarf left
+      parentName: scarf adj
+      position: {x: -0.0018745146, y: 0.0024723664, z: -0.0000016891889}
+      rotation: {x: -0.4574734, y: 0.5385309, z: 0.45763707, w: 0.53969514}
+      scale: {x: 0.9999999, y: 0.9999996, z: 0.9999999}
+    - name: unused gd mnt eri l end
+      parentName: scarf left
+      position: {x: 0.0000000043882755, y: 0.0018997823, z: 0.000000010039657}
+      rotation: {x: 0.3683133, y: -0.46110892, z: -0.53543603, w: 0.6041789}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: unused gd mnt eri l end_end
+      parentName: unused gd mnt eri l end
+      position: {x: -0, y: 0.000049998827, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape left 2a
+      parentName: spine upper
+      position: {x: -0.0050519193, y: 0.0038240924, z: -0.00012344179}
+      rotation: {x: 0.92953163, y: 0.000033526117, z: -0.00026575205, w: -0.36874235}
+      scale: {x: 1, y: 1.0000001, z: 1.0000007}
+    - name: cape left 2b
+      parentName: cape left 2a
+      position: {x: -5.995389e-10, y: 0.002831712, z: 1.6880221e-11}
+      rotation: {x: -0.000000020023977, y: -0.00000017555604, z: 0.00000017410801, w: 1}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.9999998}
+    - name: cape left 2c
+      parentName: cape left 2b
+      position: {x: 3.3396643e-11, y: 0.003988345, z: 1.3358657e-10}
+      rotation: {x: 0.0000001327135, y: 0.00000007323753, z: -0.000000074445, w: 1}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.9999998}
+    - name: cape left 2d
+      parentName: cape left 2c
+      position: {x: -4.020694e-10, y: 0.0039883363, z: -2.5029293e-10}
+      rotation: {x: 0.000000023748722, y: -8.571989e-11, z: 1.2414605e-10, w: 1}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.9999998}
+    - name: cape left 2e
+      parentName: cape left 2d
+      position: {x: -4.04616e-10, y: 0.003988333, z: 1.9019353e-10}
+      rotation: {x: -4.656756e-10, y: -1.06865645e-11, z: 2.455636e-11, w: 1}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.9999998}
+    - name: unused gd mnt slout5 end
+      parentName: cape left 2e
+      position: {x: -4.0614395e-10, y: 0.00398833, z: -7.855124e-10}
+      rotation: {x: 0.97979903, y: -0.1102951, z: 0.11180668, w: -0.12380711}
+      scale: {x: 0.99999976, y: 0.99999976, z: 0.99999976}
+    - name: unused gd mnt slout5 end_end
+      parentName: unused gd mnt slout5 end
+      position: {x: -0, y: 0.000050000097, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape right 2a
+      parentName: spine upper
+      position: {x: 0.0050518713, y: 0.0038240904, z: -0.00012541097}
+      rotation: {x: 0.92953163, y: 0.000033466495, z: -0.00026588715, w: -0.36874235}
+      scale: {x: 1, y: 1.0000001, z: 1.0000007}
+    - name: cape right 2b
+      parentName: cape right 2a
+      position: {x: 2.8107022e-10, y: 0.002831714, z: 1.9907019e-10}
+      rotation: {x: -0.000000020023972, y: 0.00000007515861, z: -0.00000008054634, w: 1}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.9999998}
+    - name: cape right 2c
+      parentName: cape right 2b
+      position: {x: 7.341441e-11, y: 0.0039883475, z: 1.9746949e-10}
+      rotation: {x: -0.00000009359796, y: -0.00000022092779, z: 0.00000022446766, w: 1}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.9999998}
+    - name: cape right 2d
+      parentName: cape right 2c
+      position: {x: 7.557537e-10, y: 0.003988338, z: 2.568413e-10}
+      rotation: {x: 0.00000010011718, y: 0.00000029405504, z: -0.00000029878396, w: 1}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.9999998}
+    - name: cape right 2e
+      parentName: cape right 2d
+      position: {x: 2.2999301e-10, y: 0.0039883326, z: 1.1146767e-10}
+      rotation: {x: 4.6564896e-10, y: 3.5242922e-12, z: -4.3201007e-12, w: 1}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.9999998}
+    - name: unused gd mnt srout5 end
+      parentName: cape right 2e
+      position: {x: -0.0000000021553568, y: 0.003988329, z: -5.477341e-10}
+      rotation: {x: 0.92567754, y: -0.2638566, z: 0.26782668, w: -0.04206743}
+      scale: {x: 0.99999994, y: 1, z: 0.9999998}
+    - name: unused gd mnt srout5 end_end
+      parentName: unused gd mnt srout5 end
+      position: {x: -0, y: 0.00005, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape right 3a
+      parentName: spine upper
+      position: {x: 0.002791738, y: 0.004641351, z: -0.00046933288}
+      rotation: {x: 0.92953163, y: 0.00003344324, z: -0.0002659247, w: -0.36874235}
+      scale: {x: 1, y: 1, z: 1.0000002}
+    - name: cape right 3b
+      parentName: cape right 3a
+      position: {x: 2.2046151e-10, y: 0.0031906685, z: -5.500624e-11}
+      rotation: {x: 0.00000007031328, y: -0.000000009113252, z: -0.0000000036245644, w: 1}
+      scale: {x: 0.9999999, y: 0.99999976, z: 0.9999998}
+    - name: cape right 3c
+      parentName: cape right 3b
+      position: {x: -4.6653437e-10, y: 0.003988335, z: -1.5956175e-10}
+      rotation: {x: 0.000000016298134, y: 0.00000014742888, z: -0.00000014979449, w: 1}
+      scale: {x: 0.9999999, y: 0.9999998, z: 0.9999999}
+    - name: cape right 3d
+      parentName: cape right 3c
+      position: {x: -6.395567e-11, y: 0.0039883466, z: 1.4500984e-10}
+      rotation: {x: -0.0000000032596454, y: -0.0000001476575, z: 0.00000015000207, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: cape right 3e
+      parentName: cape right 3d
+      position: {x: -1.6938428e-10, y: 0.003988331, z: -3.1504896e-10}
+      rotation: {x: -4.656738e-10, y: 1.3187675e-11, z: 1.9326767e-12, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: unused gd mnt br5 end
+      parentName: cape right 3e
+      position: {x: 4.258618e-10, y: 0.0039883293, z: -0.0000000010625808}
+      rotation: {x: 0.8981327, y: 0.20366153, z: -0.20712818, w: -0.33011758}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: unused gd mnt br5 end_end
+      parentName: unused gd mnt br5 end
+      position: {x: -0, y: 0.00005000014, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape left 3a
+      parentName: spine upper
+      position: {x: -0.0027919214, y: 0.004641358, z: -0.0004682392}
+      rotation: {x: 0.92953163, y: 0.000033486707, z: -0.00026590744, w: -0.36874235}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: cape left 3b
+      parentName: cape left 3a
+      position: {x: 4.0701706e-10, y: 0.0031906685, z: 1.6225386e-11}
+      rotation: {x: -0.000000025607228, y: -0.000000008827556, z: 0.000000042766146, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape left 3c
+      parentName: cape left 3b
+      position: {x: -2.7866917e-11, y: 0.0039883475, z: 6.7593646e-11}
+      rotation: {x: -0.00000011222438, y: 0.00000014711497, z: -0.00000014939963, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape left 3d
+      parentName: cape left 3c
+      position: {x: 6.686605e-11, y: 0.003988348, z: -2.4301698e-11}
+      rotation: {x: 0.00000019231811, y: -0.00000014777356, z: 0.00000015007822, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: cape left 3e
+      parentName: cape left 3d
+      position: {x: 2.5851477e-10, y: 0.0039883275, z: 8.469214e-11}
+      rotation: {x: -4.6567195e-10, y: 4.5474735e-13, z: -7.617018e-12, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd mnt bl5 end
+      parentName: cape left 3e
+      position: {x: 5.5733834e-10, y: 0.00398833, z: -0.0000000010772783}
+      rotation: {x: -0.1447394, y: 0.04003205, z: -0.040633276, w: 0.9878243}
+      scale: {x: 0.9999999, y: 1, z: 0.99999994}
+    - name: unused gd mnt bl5 end_end
+      parentName: unused gd mnt bl5 end
+      position: {x: -0, y: 0.00005000004, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: just scale me down
+      parentName: spine upper
+      position: {x: -0.00000075524713, y: 0.0036454909, z: -0.0038715925}
+      rotation: {x: -0.6696021, y: -0.000036479578, z: 0.00016351014, w: 0.74272}
+      scale: {x: 0.99999994, y: 1, z: 1.0000001}
+    - name: unused g mnt siwal lin
+      parentName: just scale me down
+      position: {x: -0.0019808481, y: -0.00005645607, z: 0.00007456004}
+      rotation: {x: -0.44347045, y: -0.00003749867, z: 0.00014905415, w: 0.896289}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: unused g mnt siwal lin low
+      parentName: unused g mnt siwal lin
+      position: {x: 4.918547e-11, y: 0.00041212872, z: 1.8218997e-10}
+      rotation: {x: 0.00000035668307, y: -0.0000000024999736, z: -0.000000107153255, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused g mnt siwal lin low end
+      parentName: unused g mnt siwal lin low
+      position: {x: 9.385985e-11, y: 0.00041212144, z: -4.9069054e-10}
+      rotation: {x: -8.881784e-15, y: 1.2619239e-11, z: -2.7625902e-11, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused g mnt siwal lin low end_end
+      parentName: unused g mnt siwal lin low end
+      position: {x: -0, y: 0.0004121222, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused g mnt siwal lout
+      parentName: just scale me down
+      position: {x: -0.0035760936, y: -0.00031454797, z: 0.00041322183}
+      rotation: {x: 0.29657328, y: -0.21988975, z: 0.66791284, w: 0.64620847}
+      scale: {x: 1, y: 1, z: 1.0000001}
+    - name: unused g mnt siwal lout end
+      parentName: unused g mnt siwal lout
+      position: {x: -6.519258e-10, y: 0.0035989787, z: 0.0000000012665987}
+      rotation: {x: -0.0000000014661057, y: 0.000000025145713, z: 0.000000027735954, w: 1}
+      scale: {x: 0.99999994, y: 0.99999994, z: 0.99999994}
+    - name: unused g mnt siwal lout end_end
+      parentName: unused g mnt siwal lout end
+      position: {x: -0, y: 0.003598978, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused g mnt siwal rin
+      parentName: just scale me down
+      position: {x: 0.001980892, y: -0.00005645592, z: 0.00007339728}
+      rotation: {x: -0.4431345, y: 0.0070346817, z: -0.021333383, w: 0.89617366}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: unused g mnt siwal rin low
+      parentName: unused g mnt siwal rin
+      position: {x: -2.4214386e-10, y: 0.0004123319, z: -5.075708e-10}
+      rotation: {x: -0.00000041001476, y: -0.0000003619498, z: 0.00000024196925, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused g mnt siwal rin low end
+      parentName: unused g mnt siwal rin low
+      position: {x: -5.5879353e-11, y: 0.0004123424, z: 9.3132255e-12}
+      rotation: {x: 4.656613e-10, y: 3.929017e-10, z: 0.000000004307367, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused g mnt siwal rin low end_end
+      parentName: unused g mnt siwal rin low end
+      position: {x: -0, y: 0.00041234266, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused g mnt siwal rout
+      parentName: just scale me down
+      position: {x: 0.0035763357, y: -0.00031454707, z: 0.00041112123}
+      rotation: {x: 0.2962185, y: 0.21992628, z: -0.6680703, w: 0.6461959}
+      scale: {x: 1.0000001, y: 1, z: 1}
+    - name: unused g mnt siwal rout end
+      parentName: unused g mnt siwal rout
+      position: {x: -3.4458936e-10, y: 0.0035989766, z: 9.313226e-10}
+      rotation: {x: 0.0000000041000026, y: -0.000000018189894, z: 0.0000000011641532, w: 1}
+      scale: {x: 1, y: 0.99999994, z: 0.99999994}
+    - name: unused g mnt siwal rout end_end
+      parentName: unused g mnt siwal rout end
+      position: {x: -0, y: 0.003598978, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused g mnt siwal m low
+      parentName: just scale me down
+      position: {x: -0.0000001519715, y: 0.000395197, z: -0.00051785354}
+      rotation: {x: -0.44347072, y: -0.00003747357, z: 0.0001487321, w: 0.8962889}
+      scale: {x: 1, y: 1.0000001, z: 1}
+    - name: unused g mnt siwal m low end
+      parentName: unused g mnt siwal m low
+      position: {x: -2.910383e-13, y: 0.0007657548, z: -1.7446239e-11}
+      rotation: {x: -0.00000014016405, y: 1.2050805e-11, z: 1.5120351e-11, w: 1}
+      scale: {x: 0.99999994, y: 1, z: 1}
+    - name: unused g mnt siwal m low end_end
+      parentName: unused g mnt siwal m low end
+      position: {x: -0, y: 0.00076575537, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: stomach adj 2
+      parentName: spine middle
+      position: {x: -3.2301272e-13, y: 2.9218306e-10, z: 6.9780765e-11}
+      rotation: {x: 1, y: 5.369507e-10, z: -0.00024946136, w: 0.000000075498036}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd stomach scl end
+      parentName: stomach adj 2
+      position: {x: -4.83125e-11, y: 0.00055393897, z: -8.376553e-11}
+      rotation: {x: 1, y: -0.000000048596796, z: -0.00024946136, w: -0.00000007551002}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd stomach scl end_end
+      parentName: unused gd stomach scl end
+      position: {x: -0, y: 0.000974921, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: stomach adj 1
+      parentName: spine middle
+      position: {x: -7.5957014e-13, y: 0.00013294705, z: -3.1754155e-11}
+      rotation: {x: 1, y: 2.3222285e-10, z: -0.00024946136, w: 0.00000004371145}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp stomach end
+      parentName: stomach adj 1
+      position: {x: -3.6998387e-11, y: 0.0004209924, z: -1.3730783e-10}
+      rotation: {x: 1, y: -0.000000036979902, z: -0.00024946136, w: -0.000000075507124}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gp stomach end_end
+      parentName: unused gp stomach end
+      position: {x: -0, y: 0.000974921, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: waist adj
+      parentName: spine lower
+      position: {x: 1.0186341e-12, y: 2.5701852e-10, z: 1.7405383e-11}
+      rotation: {x: 1, y: 7.7082674e-10, z: -0.00024946133, w: 0.00000004371158}
+      scale: {x: 1, y: 0.99999976, z: 1}
+    - name: unused gd waist scl end
+      parentName: waist adj
+      position: {x: -7.415224e-13, y: 0.0007644257, z: 9.7249285e-11}
+      rotation: {x: 1, y: -0.0000000013014194, z: -0.00024946136, w: 0.00000019470686}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused gd waist scl end_end
+      parentName: unused gd waist scl end
+      position: {x: -0, y: 0.00076443434, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg left thigh adj 1
+      parentName: root hips
+      position: {x: -0.0015953316, y: 0.00013294685, z: 0.00000019334321}
+      rotation: {x: 0.61851466, y: -0.4895296, z: -0.48201227, w: -0.38139814}
+      scale: {x: 0.9999998, y: 0.99999976, z: 1}
+    - name: unused gd hiphalf l end
+      parentName: leg left thigh adj 1
+      position: {x: -0.0000500733, y: 0.0015908262, z: 0.00019864495}
+      rotation: {x: 0.6185147, y: -0.48952937, z: -0.482015, w: 0.38139504}
+      scale: {x: 0.9999999, y: 0.9999997, z: 0.99999976}
+    - name: unused gd hiphalf l end_end
+      parentName: unused gd hiphalf l end
+      position: {x: -0, y: 0.00021049264, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: leg right thigh adj 1
+      parentName: root hips
+      position: {x: 0.0015953309, y: 0.00013294825, z: -0.00000019377886}
+      rotation: {x: 0.6187078, y: 0.4895905, z: 0.4817638, w: -0.3813207}
+      scale: {x: 1, y: 0.99999994, z: 1}
+    - name: unused gd hiphalf r end
+      parentName: leg right thigh adj 1
+      position: {x: 0.000050184484, y: 0.0015908268, z: 0.00019861835}
+      rotation: {x: 0.6187079, y: 0.48959082, z: 0.48176357, w: 0.38132045}
+      scale: {x: 1, y: 1, z: 0.99999994}
+    - name: unused gd hiphalf r end_end
+      parentName: unused gd hiphalf r end
+      position: {x: -0, y: 0.00021049264, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused armature
+      parentName: root ground
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 1, w: 0.00000004371139}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused g mnt root1
+      parentName: unused armature
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: 0, y: 0, z: 1, w: 0.00000004371139}
+      scale: {x: 1, y: 1, z: 1}
+    - name: unused g mnt root1_end
+      parentName: unused g mnt root1
+      position: {x: -0, y: 0.005, z: 0}
+      rotation: {x: 0, y: -0, z: -0, w: 1}
+      scale: {x: 1, y: 1, z: 1}
+    - name: 30_40-mesh11.008_0.1_16_16
+      parentName: DBFZ PICCOLO(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: 40_+40-mesh0.015.40-mesh0.015_0.1_16_16
+      parentName: DBFZ PICCOLO(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: 40_+40-mesh2.015.40-mesh2.015_0.1_16_16
+      parentName: DBFZ PICCOLO(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: 40_40-mesh0.016_0.1_16_16
+      parentName: DBFZ PICCOLO(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: 40_40-mesh1.016_0.1_16_16
+      parentName: DBFZ PICCOLO(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: 40_40-mesh10.009_0.1_16_16
+      parentName: DBFZ PICCOLO(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: 40_40-mesh12.008_0.1_16_16
+      parentName: DBFZ PICCOLO(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: 40_40-mesh2.016_0.1_16_16
+      parentName: DBFZ PICCOLO(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: 41_40-mesh13.008_0.1_16_16
+      parentName: DBFZ PICCOLO(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    - name: 41_40-mesh6.009_0.1_16_16
+      parentName: DBFZ PICCOLO(Clone)
+      position: {x: -0, y: 0, z: 0}
+      rotation: {x: -0.7071068, y: 0, z: -0, w: 0.7071067}
+      scale: {x: 100, y: 100, z: 100}
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    globalScale: 1
+    rootMotionBoneName: 
+    hasTranslationDoF: 0
+    hasExtraRoot: 1
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  autoGenerateAvatarMappingIfUnspecified: 1
+  animationType: 3
+  humanoidOversampling: 1
+  avatarSetup: 1
+  addHumanoidExtraRootOnlyWhenUsingAvatar: 1
+  importBlendShapeDeformPercent: 1
+  remapMaterialsIfMaterialImportModeIsNone: 0
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
